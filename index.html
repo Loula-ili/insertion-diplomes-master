@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Que deviennent les diplômés de master ?</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <h1>Que deviennent les diplômés de master ?</h1>
+    <p class="sous-titre">
+      À quelle vitesse les diplômés accèdent-ils à un emploi stable, de 6 à 30 mois après le master ?
+    </p>
+    <p class="source">
+      Source : InserSup (MESR-SIES), masters LMD, promotion 2022.
+      Taux d'emploi stable = part des CDI et des emplois de la fonction publique parmi les diplômés salariés en France.
+    </p>
+  </header>
+
+  <!-- fil d'ariane + boutons -->
+  <div id="navigation"></div>
+
+  <main>
+    <!-- gauche : domaines / petits multiples / vue B / vue C -->
+    <div id="vue-principale"></div>
+    <!-- droite : vue A + fiche hceres -->
+    <div id="detail"></div>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/d3@7"></script>
+
+  <script src="js/navigation.js"></script>
+  <script src="js/domaines.js"></script>
+  <script src="js/petits-multiples.js"></script>
+  <script src="js/vue-b.js"></script>
+  <script src="js/vue-c.js"></script>
+  <script src="js/detail.js"></script>
+
+  <!-- main.js en dernier -->
+  <script src="js/main.js"></script>
+</body>
+</html>

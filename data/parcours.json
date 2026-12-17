@@ -1,0 +1,12 @@
+{
+  "fictif": true,
+  "avertissement": "Données d'exemple inventées, en attente des statistiques par parcours de la scolarité.",
+  "informatique": [
+    { "id": "id3d", "nom": "ID3D", "sortants": null,
+      "stable": [82, 88, 91, 92, 93], "salarie": [60, null, null, null, 72], "source": "fictif" },
+    { "id": "ds", "nom": "Data Science", "sortants": null,
+      "stable": [90, 93, 94, 95, 95], "salarie": [66, null, null, null, 75], "source": "fictif" },
+    { "id": "ia", "nom": "Intelligence artificielle", "sortants": null,
+      "stable": [87, 91, 93, 94, 95], "salarie": [64, null, null, null, 74], "source": "fictif" }
+  ]
+}

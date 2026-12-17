@@ -1,0 +1,63 @@
+{
+  "source": "InserSup (MESR-SIES), édition 2026_S1, masters LMD, promotion 2022, niveau national",
+  "delais": [6, 12, 18, 24, 30],
+  "domaines": [
+    {
+      "id": "sts",
+      "nom": "Sciences, technologies, santé",
+      "stable": [68, 75, 80, 82, 84],
+      "salarie": [null, null, null, null, null],
+      "salaire_median_18": 2414,
+      "masters": [
+        { "id": "informatique", "nom": "Informatique", "sortants": 3988,
+          "stable": [88.9, 92.1, 93.3, 93.8, 94.3], "salarie": [62.1, null, null, null, 71.7],
+          "salaire_median_18": 2550, "parcours_disponibles": true },
+        { "id": "miage", "nom": "MIAGE", "sortants": 892,
+          "stable": [90.8, 94.7, 95.5, 96.1, 96.0], "salarie": [68.2, null, null, null, 72.2],
+          "salaire_median_18": 2550, "parcours_disponibles": false },
+        { "id": "maths-appli-stat", "nom": "Mathématiques appliquées, statistique", "sortants": 490,
+          "stable": [83.7, 88.8, 90.2, 91.4, 91.9], "salarie": [61.4, null, null, null, 75.0],
+          "salaire_median_18": 2800, "parcours_disponibles": false },
+        { "id": "msi", "nom": "Management des systèmes d'information", "sortants": 440,
+          "stable": [85.5, 89.2, 94.2, 95.2, 95.2], "salarie": [67.5, null, null, null, 80.1],
+          "salaire_median_18": 2450, "parcours_disponibles": false },
+        { "id": "reseaux-telecom", "nom": "Réseaux et télécommunication", "sortants": 283,
+          "stable": [93.4, 92.0, 93.8, 94.0, 94.4], "salarie": [70.0, null, null, null, 81.3],
+          "salaire_median_18": 2550, "parcours_disponibles": false },
+        { "id": "bio-info", "nom": "Bio-informatique", "sortants": 214,
+          "stable": [48.1, 48.6, 55.9, 56.6, 62.2], "salarie": [48.6, null, null, null, 69.2],
+          "salaire_median_18": 2200, "parcours_disponibles": false },
+        { "id": "miashs", "nom": "MIASHS", "sortants": 181,
+          "stable": [75.0, 88.2, 92.8, 89.9, 92.9], "salarie": [66.3, null, null, null, 77.4],
+          "salaire_median_18": 2450, "parcours_disponibles": false },
+        { "id": "info-fondamentale", "nom": "Informatique fondamentale et appliquée", "sortants": 90,
+          "stable": [87.8, 93.6, 93.9, 92.2, 93.9], "salarie": [54.4, null, null, null, 73.3],
+          "salaire_median_18": 2700, "parcours_disponibles": false }
+      ]
+    },
+    {
+      "id": "deg",
+      "nom": "Droit, économie, gestion",
+      "stable": [63, 69, 76, 78, 82],
+      "salarie": [null, null, null, null, null],
+      "salaire_median_18": 2338,
+      "masters": []
+    },
+    {
+      "id": "lla",
+      "nom": "Lettres, langues, arts",
+      "stable": [44, 51, 58, 61, 66],
+      "salarie": [null, null, null, null, null],
+      "salaire_median_18": 1925,
+      "masters": []
+    },
+    {
+      "id": "shs",
+      "nom": "Sciences humaines et sociales",
+      "stable": [42, 47, 55, 59, 64],
+      "salarie": [null, null, null, null, null],
+      "salaire_median_18": 2054,
+      "masters": []
+    }
+  ]
+}
