@@ -1,63 +1,6841 @@
 {
-  "source": "InserSup (MESR-SIES), édition 2026_S1, masters LMD, promotion 2022, niveau national",
-  "delais": [6, 12, 18, 24, 30],
-  "domaines": [
+ "source": "InserSup (MESR-SIES), édition 2026_S2, masters LMD, promotion 2022, niveau national",
+ "delais": [
+  6,
+  12,
+  18,
+  24,
+  30
+ ],
+ "domaines": [
+  {
+   "id": "sts",
+   "nom": "Sciences, technologies, santé",
+   "stable": [
+    68.0,
+    74.9,
+    79.7,
+    82.0,
+    83.9
+   ],
+   "salarie": [
+    58.3,
+    69.7,
+    70.1,
+    70.7,
+    69.7
+   ],
+   "salaire_median_18": 2415,
+   "masters": [
     {
-      "id": "sts",
-      "nom": "Sciences, technologies, santé",
-      "stable": [68, 75, 80, 82, 84],
-      "salarie": [null, null, null, null, null],
-      "salaire_median_18": 2414,
-      "masters": [
-        { "id": "informatique", "nom": "Informatique", "sortants": 3988,
-          "stable": [88.9, 92.1, 93.3, 93.8, 94.3], "salarie": [62.1, null, null, null, 71.7],
-          "salaire_median_18": 2550, "parcours_disponibles": true },
-        { "id": "miage", "nom": "MIAGE", "sortants": 892,
-          "stable": [90.8, 94.7, 95.5, 96.1, 96.0], "salarie": [68.2, null, null, null, 72.2],
-          "salaire_median_18": 2550, "parcours_disponibles": false },
-        { "id": "maths-appli-stat", "nom": "Mathématiques appliquées, statistique", "sortants": 490,
-          "stable": [83.7, 88.8, 90.2, 91.4, 91.9], "salarie": [61.4, null, null, null, 75.0],
-          "salaire_median_18": 2800, "parcours_disponibles": false },
-        { "id": "msi", "nom": "Management des systèmes d'information", "sortants": 440,
-          "stable": [85.5, 89.2, 94.2, 95.2, 95.2], "salarie": [67.5, null, null, null, 80.1],
-          "salaire_median_18": 2450, "parcours_disponibles": false },
-        { "id": "reseaux-telecom", "nom": "Réseaux et télécommunication", "sortants": 283,
-          "stable": [93.4, 92.0, 93.8, 94.0, 94.4], "salarie": [70.0, null, null, null, 81.3],
-          "salaire_median_18": 2550, "parcours_disponibles": false },
-        { "id": "bio-info", "nom": "Bio-informatique", "sortants": 214,
-          "stable": [48.1, 48.6, 55.9, 56.6, 62.2], "salarie": [48.6, null, null, null, 69.2],
-          "salaire_median_18": 2200, "parcours_disponibles": false },
-        { "id": "miashs", "nom": "MIASHS", "sortants": 181,
-          "stable": [75.0, 88.2, 92.8, 89.9, 92.9], "salarie": [66.3, null, null, null, 77.4],
-          "salaire_median_18": 2450, "parcours_disponibles": false },
-        { "id": "info-fondamentale", "nom": "Informatique fondamentale et appliquée", "sortants": 90,
-          "stable": [87.8, 93.6, 93.9, 92.2, 93.9], "salarie": [54.4, null, null, null, 73.3],
-          "salaire_median_18": 2700, "parcours_disponibles": false }
-      ]
+     "id": "informatique",
+     "nom": "Informatique",
+     "sortants": 3988,
+     "stable": [
+      88.9,
+      92.1,
+      93.3,
+      93.8,
+      94.3
+     ],
+     "salarie": [
+      62.1,
+      72.2,
+      72.5,
+      72.2,
+      71.7
+     ],
+     "salaire_median_18": 2550,
+     "parcours_disponibles": true
     },
     {
-      "id": "deg",
-      "nom": "Droit, économie, gestion",
-      "stable": [63, 69, 76, 78, 82],
-      "salarie": [null, null, null, null, null],
-      "salaire_median_18": 2338,
-      "masters": []
+     "id": "electronique-energie-electrique-automatique",
+     "nom": "Electronique, energie electrique, automatique",
+     "sortants": 1533,
+     "stable": [
+      86.9,
+      91.8,
+      94.5,
+      95.0,
+      95.0
+     ],
+     "salarie": [
+      57.0,
+      70.9,
+      73.0,
+      72.8,
+      70.8
+     ],
+     "salaire_median_18": 2460,
+     "parcours_disponibles": false
     },
     {
-      "id": "lla",
-      "nom": "Lettres, langues, arts",
-      "stable": [44, 51, 58, 61, 66],
-      "salarie": [null, null, null, null, null],
-      "salaire_median_18": 1925,
-      "masters": []
+     "id": "chimie",
+     "nom": "Chimie",
+     "sortants": 1290,
+     "stable": [
+      50.6,
+      59.6,
+      67.5,
+      75.1,
+      78.0
+     ],
+     "salarie": [
+      50.9,
+      64.5,
+      66.5,
+      67.5,
+      67.9
+     ],
+     "salaire_median_18": 2220,
+     "parcours_disponibles": false
     },
     {
-      "id": "shs",
-      "nom": "Sciences humaines et sociales",
-      "stable": [42, 47, 55, 59, 64],
-      "salarie": [null, null, null, null, null],
-      "salaire_median_18": 2054,
-      "masters": []
+     "id": "mathematiques-et-applications",
+     "nom": "Mathematiques et applications",
+     "sortants": 1154,
+     "stable": [
+      74.7,
+      82.0,
+      84.0,
+      85.1,
+      85.8
+     ],
+     "salarie": [
+      45.5,
+      58.5,
+      60.1,
+      60.6,
+      61.5
+     ],
+     "salaire_median_18": 2760,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "genie-civil",
+     "nom": "Genie civil",
+     "sortants": 1025,
+     "stable": [
+      77.9,
+      89.6,
+      93.5,
+      93.9,
+      93.7
+     ],
+     "salarie": [
+      62.2,
+      71.1,
+      72.4,
+      71.7,
+      71.0
+     ],
+     "salaire_median_18": 2390,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "ingenierie-de-la-sante",
+     "nom": "Ingenierie de la sante",
+     "sortants": 988,
+     "stable": [
+      62.6,
+      73.2,
+      80.7,
+      83.6,
+      86.1
+     ],
+     "salarie": [
+      62.0,
+      69.7,
+      69.9,
+      70.6,
+      69.6
+     ],
+     "salaire_median_18": 2470,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "biologie-sante",
+     "nom": "Biologie-sante",
+     "sortants": 908,
+     "stable": [
+      33.0,
+      34.9,
+      43.1,
+      47.0,
+      52.0
+     ],
+     "salarie": [
+      53.4,
+      65.3,
+      65.0,
+      68.5,
+      64.4
+     ],
+     "salaire_median_18": 2110,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "mecanique",
+     "nom": "Mecanique",
+     "sortants": 898,
+     "stable": [
+      75.8,
+      87.2,
+      91.2,
+      93.0,
+      92.7
+     ],
+     "salarie": [
+      57.5,
+      73.7,
+      74.1,
+      73.2,
+      74.0
+     ],
+     "salaire_median_18": 2420,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "methodes-informatiques-appliquees-a-la-gestion-des-entreprises-miage",
+     "nom": "Methodes informatiques appliquees a la gestion des entreprises-MIAGE",
+     "sortants": 892,
+     "stable": [
+      90.8,
+      94.7,
+      95.5,
+      96.0,
+      96.0
+     ],
+     "salarie": [
+      68.2,
+      73.6,
+      74.6,
+      73.8,
+      72.2
+     ],
+     "salaire_median_18": 2550,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "biodiversite-ecologie-et-evolution",
+     "nom": "Biodiversite, ecologie et evolution",
+     "sortants": 836,
+     "stable": [
+      28.0,
+      31.2,
+      42.4,
+      47.2,
+      53.4
+     ],
+     "salarie": [
+      47.5,
+      69.5,
+      61.6,
+      66.4,
+      63.2
+     ],
+     "salaire_median_18": 1800,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "ingenierie-des-systemes-complexes",
+     "nom": "Ingenierie des systemes complexes",
+     "sortants": 753,
+     "stable": [
+      83.3,
+      91.0,
+      93.1,
+      94.6,
+      94.3
+     ],
+     "salarie": [
+      58.0,
+      70.0,
+      71.0,
+      70.8,
+      69.7
+     ],
+     "salaire_median_18": 2550,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "genie-industriel",
+     "nom": "Genie industriel",
+     "sortants": 650,
+     "stable": [
+      78.5,
+      87.5,
+      92.7,
+      95.3,
+      94.7
+     ],
+     "salarie": [
+      60.1,
+      75.1,
+      75.7,
+      74.7,
+      74.7
+     ],
+     "salaire_median_18": 2480,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "staps-activite-physique-adaptee-et-sante",
+     "nom": "STAPS:activite physique adaptee et sante",
+     "sortants": 621,
+     "stable": [
+      48.9,
+      59.1,
+      69.1,
+      72.4,
+      76.4
+     ],
+     "salarie": [
+      75.4,
+      77.6,
+      78.3,
+      79.9,
+      79.2
+     ],
+     "salaire_median_18": 1890,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "sciences-de-la-terre-et-des-planetes-environnement",
+     "nom": "Sciences de la terre et des planetes, environnement",
+     "sortants": 613,
+     "stable": [
+      55.6,
+      64.8,
+      74.9,
+      77.8,
+      78.5
+     ],
+     "salarie": [
+      54.3,
+      64.0,
+      61.8,
+      61.8,
+      63.0
+     ],
+     "salaire_median_18": 2200,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "sciences-du-medicament-et-des-produits-de-sante",
+     "nom": "Sciences du medicament et des produits de sante",
+     "sortants": 605,
+     "stable": [
+      56.6,
+      68.1,
+      74.9,
+      82.5,
+      83.5
+     ],
+     "salarie": [
+      62.5,
+      69.4,
+      71.1,
+      70.9,
+      70.9
+     ],
+     "salaire_median_18": 2630,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "sante-publique",
+     "nom": "Sante publique",
+     "sortants": 570,
+     "stable": [
+      42.6,
+      51.8,
+      59.5,
+      64.4,
+      69.1
+     ],
+     "salarie": [
+      66.7,
+      76.6,
+      77.8,
+      79.0,
+      78.0
+     ],
+     "salaire_median_18": 2280,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "staps-management-du-sport",
+     "nom": "STAPS:management du sport",
+     "sortants": 561,
+     "stable": [
+      55.0,
+      62.0,
+      68.6,
+      68.7,
+      76.1
+     ],
+     "salarie": [
+      65.8,
+      75.4,
+      74.2,
+      80.1,
+      73.0
+     ],
+     "salaire_median_18": 1900,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "energie",
+     "nom": "Energie",
+     "sortants": 514,
+     "stable": [
+      79.1,
+      86.0,
+      89.4,
+      91.9,
+      93.0
+     ],
+     "salarie": [
+      62.5,
+      73.6,
+      73.4,
+      74.0,
+      72.0
+     ],
+     "salaire_median_18": 2490,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "mathematiques-appliquees-statistique",
+     "nom": "Mathematiques appliquees, statistique",
+     "sortants": 490,
+     "stable": [
+      83.7,
+      88.8,
+      90.2,
+      91.4,
+      91.9
+     ],
+     "salarie": [
+      61.4,
+      75.6,
+      76.6,
+      77.2,
+      75.0
+     ],
+     "salaire_median_18": 2800,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "sciences-et-genie-des-materiaux",
+     "nom": "Sciences et genie des materiaux",
+     "sortants": 393,
+     "stable": [
+      65.4,
+      74.9,
+      80.2,
+      83.7,
+      84.2
+     ],
+     "salarie": [
+      47.8,
+      58.8,
+      63.1,
+      62.3,
+      64.4
+     ],
+     "salaire_median_18": 2390,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "physique-fondamentale-et-applications",
+     "nom": "Physique fondamentale et applications",
+     "sortants": 366,
+     "stable": [
+      62.6,
+      73.8,
+      78.3,
+      80.0,
+      79.0
+     ],
+     "salarie": [
+      45.4,
+      51.9,
+      55.2,
+      57.1,
+      56.8
+     ],
+     "salaire_median_18": 2430,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "nutrition-et-sciences-des-aliments",
+     "nom": "Nutrition et sciences des aliments",
+     "sortants": 348,
+     "stable": [
+      45.5,
+      61.2,
+      74.7,
+      77.0,
+      80.9
+     ],
+     "salarie": [
+      67.0,
+      73.1,
+      70.2,
+      72.2,
+      71.9
+     ],
+     "salaire_median_18": 2060,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "sciences-et-technologie-de-l-agriculture-de-l-alimentation-et-de-l-environnement",
+     "nom": "Sciences et technologie de l'agriculture, de l'alimentation et de l'environnement",
+     "sortants": 341,
+     "stable": [
+      42.0,
+      54.3,
+      65.3,
+      70.3,
+      75.3
+     ],
+     "salarie": [
+      53.1,
+      64.2,
+      62.5,
+      65.1,
+      65.4
+     ],
+     "salaire_median_18": 2050,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "staps-entrainement-et-optimisation-de-la-performance-sportive",
+     "nom": "STAPS:entrainement et optimisation de la performance sportive",
+     "sortants": 333,
+     "stable": [
+      47.1,
+      50.7,
+      62.8,
+      63.3,
+      68.1
+     ],
+     "salarie": [
+      56.8,
+      61.0,
+      58.9,
+      59.8,
+      56.5
+     ],
+     "salaire_median_18": 1700,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "physique",
+     "nom": "Physique",
+     "sortants": 323,
+     "stable": [
+      60.8,
+      67.2,
+      70.7,
+      71.0,
+      72.8
+     ],
+     "salarie": [
+      45.8,
+      55.6,
+      55.9,
+      57.4,
+      55.6
+     ],
+     "salaire_median_18": 2460,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "ingenierie-de-conception",
+     "nom": "Ingenierie de conception",
+     "sortants": 321,
+     "stable": [
+      68.2,
+      79.9,
+      87.5,
+      89.7,
+      89.9
+     ],
+     "salarie": [
+      65.7,
+      76.0,
+      79.4,
+      78.8,
+      77.3
+     ],
+     "salaire_median_18": 2310,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "reseaux-et-telecommunication",
+     "nom": "Reseaux et telecommunication",
+     "sortants": 283,
+     "stable": [
+      93.4,
+      92.0,
+      93.8,
+      94.0,
+      94.3
+     ],
+     "salarie": [
+      70.0,
+      83.8,
+      84.8,
+      82.7,
+      81.3
+     ],
+     "salaire_median_18": 2550,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "sciences-du-vivant",
+     "nom": "Sciences du vivant",
+     "sortants": 274,
+     "stable": [
+      32.2,
+      32.7,
+      40.4,
+      45.4,
+      54.8
+     ],
+     "salarie": [
+      43.1,
+      58.0,
+      58.8,
+      59.5,
+      57.3
+     ],
+     "salaire_median_18": 1920,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "biologie-moleculaire-et-cellulaire",
+     "nom": "Biologie moleculaire et cellulaire",
+     "sortants": 272,
+     "stable": [
+      41.1,
+      37.4,
+      40.1,
+      42.2,
+      45.2
+     ],
+     "salarie": [
+      47.4,
+      63.5,
+      64.6,
+      65.7,
+      64.6
+     ],
+     "salaire_median_18": 2230,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "genie-des-procedes-et-des-bio-procedes",
+     "nom": "Genie des procedes et des bio-procedes",
+     "sortants": 271,
+     "stable": [
+      72.7,
+      81.2,
+      86.1,
+      90.0,
+      88.2
+     ],
+     "salarie": [
+      52.8,
+      69.7,
+      70.8,
+      69.3,
+      68.2
+     ],
+     "salaire_median_18": 2300,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "biologie-agrosciences",
+     "nom": "Biologie, agrosciences",
+     "sortants": 238,
+     "stable": [
+      47.0,
+      59.1,
+      70.9,
+      76.1,
+      76.9
+     ],
+     "salarie": [
+      55.5,
+      66.8,
+      66.4,
+      68.5,
+      71.0
+     ],
+     "salaire_median_18": 2020,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "qualite-hygiene-securite",
+     "nom": "Qualite, hygiene, securite",
+     "sortants": 236,
+     "stable": [
+      75.3,
+      85.0,
+      91.1,
+      92.2,
+      93.3
+     ],
+     "salarie": [
+      67.0,
+      79.2,
+      80.9,
+      81.4,
+      81.8
+     ],
+     "salaire_median_18": 2400,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "biotechnologies",
+     "nom": "Biotechnologies",
+     "sortants": 228,
+     "stable": [
+      35.9,
+      47.4,
+      63.5,
+      65.8,
+      75.5
+     ],
+     "salarie": [
+      51.3,
+      66.4,
+      64.6,
+      67.7,
+      65.9
+     ],
+     "salaire_median_18": 2080,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "actuariat",
+     "nom": "Actuariat",
+     "sortants": 224,
+     "stable": [
+      89.5,
+      91.9,
+      95.3,
+      96.6,
+      98.8
+     ],
+     "salarie": [
+      67.9,
+      77.2,
+      75.5,
+      78.6,
+      76.8
+     ],
+     "salaire_median_18": 3090,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "genie-mecanique",
+     "nom": "Genie mecanique",
+     "sortants": 224,
+     "stable": [
+      80.7,
+      89.3,
+      94.6,
+      95.6,
+      97.7
+     ],
+     "salarie": [
+      69.2,
+      79.5,
+      82.6,
+      80.8,
+      78.6
+     ],
+     "salaire_median_18": 2400,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "physique-appliquee-et-ingenierie-physique",
+     "nom": "Physique appliquee et ingenierie physique",
+     "sortants": 219,
+     "stable": [
+      74.6,
+      80.0,
+      87.9,
+      91.2,
+      92.6
+     ],
+     "salarie": [
+      52.0,
+      65.9,
+      67.7,
+      67.3,
+      67.3
+     ],
+     "salaire_median_18": 2360,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "bio-informatique",
+     "nom": "Bio-informatique",
+     "sortants": 214,
+     "stable": [
+      48.1,
+      48.6,
+      55.9,
+      56.6,
+      62.2
+     ],
+     "salarie": [
+      48.6,
+      67.3,
+      67.8,
+      71.0,
+      69.2
+     ],
+     "salaire_median_18": 2200,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "staps-ingenierie-et-ergonomie-de-l-activite-physique",
+     "nom": "STAPS:ingenierie et ergonomie de l'activite physique",
+     "sortants": 200,
+     "stable": [
+      57.3,
+      62.3,
+      74.2,
+      75.0,
+      82.4
+     ],
+     "salarie": [
+      55.0,
+      69.0,
+      66.0,
+      68.0,
+      65.5
+     ],
+     "salaire_median_18": 2170,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "biologie-integrative-et-physiologie",
+     "nom": "Biologie integrative et physiologie",
+     "sortants": 197,
+     "stable": [
+      37.2,
+      40.9,
+      44.0,
+      45.8,
+      52.8
+     ],
+     "salarie": [
+      47.7,
+      64.5,
+      58.9,
+      66.5,
+      63.5
+     ],
+     "salaire_median_18": 2250,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "automatique-robotique",
+     "nom": "Automatique, robotique",
+     "sortants": 190,
+     "stable": [
+      80.2,
+      83.3,
+      86.0,
+      86.4,
+      92.0
+     ],
+     "salarie": [
+      45.3,
+      59.7,
+      63.4,
+      61.8,
+      59.2
+     ],
+     "salaire_median_18": 2470,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "mathematiques-et-informatique-appliquees-aux-sciences-humaines-et-sociales-miashs",
+     "nom": "Mathematiques et informatique appliquees aux sciences humaines et sociales -MIASHS",
+     "sortants": 181,
+     "stable": [
+      75.0,
+      88.2,
+      92.8,
+      89.9,
+      92.9
+     ],
+     "salarie": [
+      66.3,
+      74.6,
+      76.8,
+      76.8,
+      77.3
+     ],
+     "salaire_median_18": 2450,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "sciences-de-l-eau",
+     "nom": "Sciences de l'eau",
+     "sortants": 176,
+     "stable": [
+      41.4,
+      51.6,
+      54.3,
+      56.4,
+      62.2
+     ],
+     "salarie": [
+      63.1,
+      72.7,
+      79.5,
+      79.5,
+      81.2
+     ],
+     "salaire_median_18": 2040,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "optique-image-vision-multimedia",
+     "nom": "Optique, image, vision, multimedia",
+     "sortants": 168,
+     "stable": [
+      80.8,
+      87.2,
+      89.0,
+      89.5,
+      91.5
+     ],
+     "salarie": [
+      43.5,
+      51.2,
+      54.2,
+      56.5,
+      56.0
+     ],
+     "salaire_median_18": 2480,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "sciences-de-la-mer",
+     "nom": "Sciences de la mer",
+     "sortants": 163,
+     "stable": [
+      21.3,
+      28.0,
+      35.6,
+      43.3,
+      52.9
+     ],
+     "salarie": [
+      37.4,
+      57.1,
+      55.2,
+      55.2,
+      52.1
+     ],
+     "salaire_median_18": 1830,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "audiovisuel-medias-interactifs-numeriques-jeux",
+     "nom": "Audiovisuel, medias interactifs numeriques, jeux",
+     "sortants": 149,
+     "stable": [
+      40.6,
+      58.6,
+      62.9,
+      68.2,
+      66.4
+     ],
+     "salarie": [
+      64.4,
+      66.4,
+      70.5,
+      71.8,
+      73.8
+     ],
+     "salaire_median_18": 2130,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "chimie-et-sciences-du-vivant",
+     "nom": "Chimie et sciences du vivant",
+     "sortants": 139,
+     "stable": [
+      40.0,
+      44.4,
+      60.8,
+      60.6,
+      72.7
+     ],
+     "salarie": [
+      54.0,
+      64.3,
+      69.3,
+      74.3,
+      70.7
+     ],
+     "salaire_median_18": 2190,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "sante",
+     "nom": "Sante",
+     "sortants": 135,
+     "stable": [
+      57.5,
+      67.0,
+      70.0,
+      76.0,
+      77.2
+     ],
+     "salarie": [
+      64.4,
+      74.1,
+      74.1,
+      74.1,
+      74.8
+     ],
+     "salaire_median_18": 2320,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "aeronautique-et-espace",
+     "nom": "Aeronautique et espace",
+     "sortants": 134,
+     "stable": [
+      89.1,
+      94.1,
+      92.1,
+      91.6,
+      88.9
+     ],
+     "salarie": [
+      41.0,
+      72.1,
+      72.1,
+      67.9,
+      70.7
+     ],
+     "salaire_median_18": 2500,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "traitement-du-signal-et-des-images",
+     "nom": "Traitement du signal et des images",
+     "sortants": 133,
+     "stable": [
+      72.9,
+      82.7,
+      86.1,
+      85.4,
+      87.0
+     ],
+     "salarie": [
+      52.6,
+      60.9,
+      59.4,
+      61.6,
+      57.9
+     ],
+     "salaire_median_18": 2400,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "microbiologie",
+     "nom": "Microbiologie",
+     "sortants": 123,
+     "stable": [
+      32.3,
+      39.6,
+      42.5,
+      49.4,
+      59.5
+     ],
+     "salarie": [
+      52.9,
+      74.0,
+      70.7,
+      70.7,
+      68.3
+     ],
+     "salaire_median_18": 1970,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "chimie-et-sciences-des-materiaux",
+     "nom": "Chimie et sciences des materiaux",
+     "sortants": 112,
+     "stable": [
+      64.0,
+      76.9,
+      83.6,
+      88.6,
+      84.7
+     ],
+     "salarie": [
+      44.6,
+      58.0,
+      59.8,
+      62.5,
+      64.3
+     ],
+     "salaire_median_18": 2540,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "sciences-et-techniques-des-activites-physiques-et-sportives-staps",
+     "nom": "Sciences et techniques des activites physiques et sportives-STAPS",
+     "sortants": 104,
+     "stable": [
+      66.1,
+      62.1,
+      66.2,
+      63.4,
+      75.8
+     ],
+     "salarie": [
+      59.6,
+      63.5,
+      62.5,
+      68.3,
+      63.5
+     ],
+     "salaire_median_18": 1890,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "ingenierie-nucleaire",
+     "nom": "Ingenierie nucleaire",
+     "sortants": 100,
+     "stable": [
+      84.3,
+      91.8,
+      95.9,
+      97.3,
+      95.9
+     ],
+     "salarie": [
+      70.0,
+      73.0,
+      73.0,
+      73.0,
+      73.0
+     ],
+     "salaire_median_18": 2620,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "georessources-georisques-geotechnique",
+     "nom": "Georessources, georisques, geotechnique",
+     "sortants": 100,
+     "stable": [
+      73.0,
+      76.5,
+      79.3,
+      79.8,
+      83.0
+     ],
+     "salarie": [
+      74.0,
+      84.2,
+      86.1,
+      88.1,
+      87.1
+     ],
+     "salaire_median_18": 2140,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "nanosciences-et-nanotechnologies",
+     "nom": "Nanosciences et nanotechnologies",
+     "sortants": 98,
+     "stable": [
+      60.6,
+      67.4,
+      63.6,
+      63.0,
+      64.6
+     ],
+     "salarie": [
+      33.7,
+      43.9,
+      44.9,
+      46.9,
+      49.0
+     ],
+     "salaire_median_18": 2450,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "informatique-fondamentale-et-appliquee",
+     "nom": "Informatique fondamentale et appliquee",
+     "sortants": 90,
+     "stable": [
+      87.8,
+      93.5,
+      93.8,
+      92.2,
+      93.9
+     ],
+     "salarie": [
+      54.4,
+      68.9,
+      72.2,
+      71.1,
+      73.3
+     ],
+     "salaire_median_18": 2700,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "biologie-vegetale",
+     "nom": "Biologie vegetale",
+     "sortants": 89,
+     "stable": [
+      33.3,
+      44.6,
+      50.0,
+      51.6,
+      57.9
+     ],
+     "salarie": [
+      47.2,
+      62.9,
+      62.9,
+      71.9,
+      64.0
+     ],
+     "salaire_median_18": 1850,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "maintenance-aeronautique",
+     "nom": "Maintenance aeronautique",
+     "sortants": 80,
+     "stable": [
+      90.3,
+      92.4,
+      94.1,
+      96.9,
+      96.9
+     ],
+     "salarie": [
+      77.5,
+      82.5,
+      85.0,
+      81.2,
+      80.0
+     ],
+     "salaire_median_18": 2380,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "sciences-de-la-vigne-et-du-vin",
+     "nom": "Sciences de la vigne et du vin",
+     "sortants": 77,
+     "stable": [
+      36.4,
+      51.4,
+      67.6,
+      72.1,
+      80.6
+     ],
+     "salarie": [
+      28.6,
+      45.5,
+      48.0,
+      55.8,
+      46.8
+     ],
+     "salaire_median_18": 1980,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "chimie-moleculaire",
+     "nom": "Chimie moleculaire",
+     "sortants": 77,
+     "stable": [
+      51.4,
+      67.3,
+      68.5,
+      78.4,
+      83.7
+     ],
+     "salarie": [
+      45.5,
+      67.5,
+      70.1,
+      66.2,
+      63.6
+     ],
+     "salaire_median_18": 2110,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "mathematiques",
+     "nom": "Mathematiques",
+     "sortants": 75,
+     "stable": [
+      71.4,
+      70.8,
+      72.0,
+      77.4,
+      76.9
+     ],
+     "salarie": [
+      46.7,
+      64.0,
+      66.7,
+      70.7,
+      69.3
+     ],
+     "salaire_median_18": 2400,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "instrumentation-mesure-metrologie",
+     "nom": "Instrumentation, mesure, metrologie",
+     "sortants": 74,
+     "stable": [
+      81.4,
+      88.9,
+      90.0,
+      93.1,
+      94.9
+     ],
+     "salarie": [
+      58.1,
+      73.0,
+      81.1,
+      78.4,
+      79.7
+     ],
+     "salaire_median_18": 2380,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "neurosciences",
+     "nom": "Neurosciences",
+     "sortants": 74,
+     "stable": [
+      20.8,
+      16.1,
+      26.5,
+      33.3,
+      40.0
+     ],
+     "salarie": [
+      32.4,
+      41.9,
+      46.0,
+      48.6,
+      47.3
+     ],
+     "salaire_median_18": 2000,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "sciences-de-la-vision",
+     "nom": "Sciences de la vision",
+     "sortants": 74,
+     "stable": [
+      89.1,
+      93.8,
+      95.2,
+      98.4,
+      94.9
+     ],
+     "salarie": [
+      86.5,
+      87.8,
+      85.1,
+      85.1,
+      79.7
+     ],
+     "salaire_median_18": 2490,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "ergonomie",
+     "nom": "Ergonomie",
+     "sortants": 72,
+     "stable": [
+      48.6,
+      55.1,
+      71.7,
+      75.0,
+      78.6
+     ],
+     "salarie": [
+      48.6,
+      68.1,
+      73.6,
+      83.3,
+      77.8
+     ],
+     "salaire_median_18": 2360,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "biologie",
+     "nom": "Biologie",
+     "sortants": 67,
+     "stable": [
+      31.2,
+      43.2,
+      52.4,
+      47.5,
+      61.1
+     ],
+     "salarie": [
+      47.8,
+      55.2,
+      62.7,
+      59.7,
+      53.7
+     ],
+     "salaire_median_18": 1950,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "automatique-et-systemes-electriques",
+     "nom": "Automatique et systemes electriques",
+     "sortants": 67,
+     "stable": [
+      90.0,
+      97.9,
+      95.9,
+      92.2,
+      94.0
+     ],
+     "salarie": [
+      59.7,
+      69.6,
+      71.0,
+      73.9,
+      72.5
+     ],
+     "salaire_median_18": 2480,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "energetique-thermique",
+     "nom": "Energetique, thermique",
+     "sortants": 66,
+     "stable": [
+      82.0,
+      94.3,
+      94.6,
+      98.3,
+      98.2
+     ],
+     "salarie": [
+      75.8,
+      80.3,
+      84.8,
+      87.9,
+      84.8
+     ],
+     "salaire_median_18": 2350,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "toxicologie-et-eco-toxicologie",
+     "nom": "Toxicologie et eco-toxicologie",
+     "sortants": 63,
+     "stable": [
+      46.3,
+      56.5,
+      69.4,
+      79.2,
+      80.4
+     ],
+     "salarie": [
+      65.1,
+      73.0,
+      77.8,
+      76.2,
+      73.0
+     ],
+     "salaire_median_18": 2260,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "sciences-pour-l-environnement",
+     "nom": "Sciences pour l'environnement",
+     "sortants": 61,
+     "stable": [
+      30.6,
+      28.6,
+      41.7,
+      39.0,
+      37.5
+     ],
+     "salarie": [
+      59.0,
+      68.8,
+      59.0,
+      67.2,
+      65.6
+     ],
+     "salaire_median_18": 1800,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "technologie-marine-marine-technology",
+     "nom": "Technologie marine / marine technology",
+     "sortants": 59,
+     "stable": [
+      92.3,
+      83.9,
+      82.3,
+      90.9,
+      88.2
+     ],
+     "salarie": [
+      44.1,
+      52.5,
+      57.6,
+      55.9,
+      57.6
+     ],
+     "salaire_median_18": 2570,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "sciences-de-l-ocean-de-l-atmosphere-et-du-climat",
+     "nom": "Sciences de l'ocean, de l'atmosphere et du climat",
+     "sortants": 59,
+     "stable": [
+      41.7,
+      37.9,
+      51.5,
+      50.0,
+      60.6
+     ],
+     "salarie": [
+      40.7,
+      49.1,
+      55.9,
+      64.4,
+      55.9
+     ],
+     "salaire_median_18": 2230,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "chimie-physique-et-analytique",
+     "nom": "Chimie physique et analytique",
+     "sortants": 58,
+     "stable": [
+      41.9,
+      61.5,
+      63.4,
+      78.0,
+      77.5
+     ],
+     "salarie": [
+      53.5,
+      67.2,
+      70.7,
+      70.7,
+      69.0
+     ],
+     "salaire_median_18": 2250,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "ethologie",
+     "nom": "Ethologie",
+     "sortants": 57,
+     "stable": [
+      33.3,
+      40.5,
+      44.1,
+      50.0,
+      59.0
+     ],
+     "salarie": [
+      52.6,
+      64.9,
+      59.6,
+      66.7,
+      68.4
+     ],
+     "salaire_median_18": 1640,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "informatique-et-ingenierie-des-systemes-complexes",
+     "nom": "Informatique et ingenierie des systemes complexes",
+     "sortants": 44,
+     "stable": [
+      100.0,
+      96.8,
+      96.9,
+      97.0,
+      97.0
+     ],
+     "salarie": [
+      54.5,
+      70.5,
+      72.7,
+      75.0,
+      75.0
+     ],
+     "salaire_median_18": 2670,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "acoustique",
+     "nom": "Acoustique",
+     "sortants": 43,
+     "stable": [
+      75.9,
+      93.5,
+      93.1,
+      89.3,
+      95.8
+     ],
+     "salarie": [
+      67.4,
+      72.1,
+      67.4,
+      65.1,
+      55.8
+     ],
+     "salaire_median_18": 2500,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "biochimie-biologie-moleculaire",
+     "nom": "Biochimie, biologie moleculaire",
+     "sortants": 41,
+     "stable": [
+      25.0,
+      37.5,
+      54.2,
+      51.9,
+      63.0
+     ],
+     "salarie": [
+      39.0,
+      58.5,
+      58.5,
+      65.8,
+      65.8
+     ],
+     "salaire_median_18": null,
+     "parcours_disponibles": false,
+     "promos": [
+      "2021",
+      "2022"
+     ]
+    },
+    {
+     "id": "biologie-de-la-conservation",
+     "nom": "Biologie de la conservation",
+     "sortants": 41,
+     "stable": [
+      27.3,
+      26.3,
+      38.9,
+      50.0,
+      58.8
+     ],
+     "salarie": [
+      26.8,
+      46.3,
+      43.9,
+      43.9,
+      41.5
+     ],
+     "salaire_median_18": null,
+     "parcours_disponibles": false,
+     "promos": [
+      "2021",
+      "2022"
+     ]
+    },
+    {
+     "id": "ingenierie-de-l-image-ingenierie-du-son",
+     "nom": "Ingenierie de l'image, ingenierie du son",
+     "sortants": 39,
+     "stable": [
+      15.4,
+      24.1,
+      30.0,
+      25.0,
+      29.2
+     ],
+     "salarie": [
+      33.3,
+      72.5,
+      50.0,
+      70.0,
+      60.0
+     ],
+     "salaire_median_18": null,
+     "parcours_disponibles": false,
+     "promos": [
+      "2021",
+      "2022"
+     ]
+    },
+    {
+     "id": "sciences-et-ingenierie-des-donnees",
+     "nom": "Sciences et ingenierie des donnees",
+     "sortants": 38,
+     "stable": [
+      100.0,
+      96.8,
+      93.5,
+      93.8,
+      96.9
+     ],
+     "salarie": [
+      68.4,
+      81.6,
+      81.6,
+      84.2,
+      84.2
+     ],
+     "salaire_median_18": 2720,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "genie-petrolier-petroleum-engineering",
+     "nom": "Genie petrolier / petroleum engineering",
+     "sortants": 38,
+     "stable": [
+      28.6,
+      42.9,
+      65.4,
+      82.8,
+      85.2
+     ],
+     "salarie": [
+      55.3,
+      73.7,
+      68.4,
+      76.3,
+      71.0
+     ],
+     "salaire_median_18": null,
+     "parcours_disponibles": false,
+     "promos": [
+      "2021",
+      "2022"
+     ]
+    },
+    {
+     "id": "sciences-de-la-matiere",
+     "nom": "Sciences de la matiere",
+     "sortants": 37,
+     "stable": [
+      47.4,
+      69.2,
+      70.4,
+      70.8,
+      73.9
+     ],
+     "salarie": [
+      51.4,
+      70.3,
+      73.0,
+      64.9,
+      62.2
+     ],
+     "salaire_median_18": 2190,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "ingenierie-et-innovation-en-images-et-reseaux",
+     "nom": "Ingenierie et innovation en images et reseaux",
+     "sortants": 37,
+     "stable": [
+      92.3,
+      100.0,
+      100.0,
+      100.0,
+      100.0
+     ],
+     "salarie": [
+      35.1,
+      56.8,
+      54.0,
+      56.8,
+      54.0
+     ],
+     "salaire_median_18": 2570,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "genetique",
+     "nom": "Genetique",
+     "sortants": 34,
+     "stable": [
+      33.3,
+      35.7,
+      41.7,
+      35.7,
+      20.0
+     ],
+     "salarie": [
+      26.5,
+      41.2,
+      35.3,
+      41.2,
+      44.1
+     ],
+     "salaire_median_18": null,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "sciences-et-numerique-pour-la-sante",
+     "nom": "Sciences et numerique pour la sante",
+     "sortants": 33,
+     "stable": [
+      61.9,
+      66.7,
+      71.4,
+      89.3,
+      89.3
+     ],
+     "salarie": [
+      63.6,
+      81.8,
+      84.8,
+      84.8,
+      84.8
+     ],
+     "salaire_median_18": 2450,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "sciences-marines-marine-sciences",
+     "nom": "Sciences marines / marine sciences",
+     "sortants": 32,
+     "stable": [
+      41.2,
+      47.6,
+      70.0,
+      66.7,
+      73.7
+     ],
+     "salarie": [
+      53.1,
+      65.6,
+      62.5,
+      65.6,
+      59.4
+     ],
+     "salaire_median_18": null,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "cancer",
+     "nom": "Cancer",
+     "sortants": 31,
+     "stable": [
+      18.8,
+      6.2,
+      23.5,
+      33.3,
+      28.6
+     ],
+     "salarie": [
+      51.6,
+      51.6,
+      54.8,
+      58.1,
+      67.7
+     ],
+     "salaire_median_18": null,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "systemes-de-calculs-embarques",
+     "nom": "Systemes de calculs embarques",
+     "sortants": 30,
+     "stable": [
+      89.5,
+      90.9,
+      95.2,
+      100.0,
+      100.0
+     ],
+     "salarie": [
+      63.3,
+      73.3,
+      70.0,
+      66.7,
+      70.0
+     ],
+     "salaire_median_18": null,
+     "parcours_disponibles": false,
+     "promos": [
+      "2021",
+      "2022"
+     ]
+    },
+    {
+     "id": "mathematiques-donnees-et-apprentissage",
+     "nom": "Mathematiques, donnees et apprentissage",
+     "sortants": 30,
+     "stable": [
+      56.2,
+      45.0,
+      55.6,
+      64.7,
+      75.0
+     ],
+     "salarie": [
+      53.3,
+      66.7,
+      60.0,
+      56.7,
+      53.3
+     ],
+     "salaire_median_18": null,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "sciences-de-l-univers-et-technologies-spatiales",
+     "nom": "Sciences de l'univers et technologies spatiales",
+     "sortants": 30,
+     "stable": [
+      80.0,
+      77.8,
+      76.5,
+      82.3,
+      93.8
+     ],
+     "salarie": [
+      50.0,
+      60.0,
+      56.7,
+      56.7,
+      53.3
+     ],
+     "salaire_median_18": null,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "acoustique-et-musicologie",
+     "nom": "Acoustique et musicologie",
+     "sortants": 30,
+     "stable": [
+      60.0,
+      72.2,
+      71.4,
+      76.2,
+      72.2
+     ],
+     "salarie": [
+      50.0,
+      60.0,
+      70.0,
+      70.0,
+      60.0
+     ],
+     "salaire_median_18": null,
+     "parcours_disponibles": false,
+     "promos": [
+      "2021",
+      "2022"
+     ]
+    },
+    {
+     "id": "bio-geosciences",
+     "nom": "Bio-geosciences",
+     "sortants": 29,
+     "stable": [
+      23.1,
+      17.6,
+      28.6,
+      15.0,
+      26.7
+     ],
+     "salarie": [
+      44.8,
+      56.7,
+      46.7,
+      66.7,
+      50.0
+     ],
+     "salaire_median_18": null,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "approches-interdisciplinaires-de-la-recherche-et-de-l-enseignement-aire",
+     "nom": "Approches interdisciplinaires de la recherche et de l'enseignement (aire)",
+     "sortants": 27,
+     "stable": [
+      81.8,
+      85.7,
+      92.3,
+      78.6,
+      84.6
+     ],
+     "salarie": [
+      40.7,
+      51.9,
+      48.1,
+      51.9,
+      48.1
+     ],
+     "salaire_median_18": null,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "calcul-haute-performance-simulation",
+     "nom": "Calcul haute performance, simulation",
+     "sortants": 27,
+     "stable": [
+      71.4,
+      82.3,
+      87.5,
+      68.8,
+      78.6
+     ],
+     "salarie": [
+      25.9,
+      63.0,
+      59.3,
+      59.3,
+      51.9
+     ],
+     "salaire_median_18": null,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "sante-publique-public-health",
+     "nom": "Sante publique / public health",
+     "sortants": 25,
+     "stable": [
+      33.3,
+      33.3,
+      57.1,
+      42.9,
+      42.9
+     ],
+     "salarie": [
+      24.0,
+      36.0,
+      28.0,
+      28.0,
+      28.0
+     ],
+     "salaire_median_18": null,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "biomecanique",
+     "nom": "Biomecanique",
+     "sortants": 25,
+     "stable": [
+      37.5,
+      60.0,
+      78.6,
+      80.0,
+      87.5
+     ],
+     "salarie": [
+      64.0,
+      60.0,
+      56.0,
+      60.0,
+      64.0
+     ],
+     "salaire_median_18": null,
+     "parcours_disponibles": false,
+     "promos": [
+      "2021",
+      "2022"
+     ]
+    },
+    {
+     "id": "pharmacologie",
+     "nom": "Pharmacologie",
+     "sortants": 22,
+     "stable": [
+      25.0,
+      23.1,
+      33.3,
+      36.4,
+      33.3
+     ],
+     "salarie": [
+      54.5,
+      59.1,
+      54.5,
+      50.0,
+      54.5
+     ],
+     "salaire_median_18": null,
+     "parcours_disponibles": false,
+     "promos": [
+      "2021",
+      "2022"
+     ]
+    },
+    {
+     "id": "biologie-structurale-genomique",
+     "nom": "Biologie structurale, genomique",
+     "sortants": 21,
+     "stable": [
+      60.0,
+      35.7,
+      50.0,
+      35.3,
+      33.3
+     ],
+     "salarie": [
+      23.8,
+      66.7,
+      76.2,
+      81.0,
+      85.7
+     ],
+     "salaire_median_18": null,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "immunologie",
+     "nom": "Immunologie",
+     "sortants": 19,
+     "stable": [
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     "salarie": [
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     "salaire_median_18": null,
+     "parcours_disponibles": false,
+     "promos": [
+      "2021",
+      "2022"
+     ]
+    },
+    {
+     "id": "science-des-donnees",
+     "nom": "Science des donnees",
+     "sortants": 13,
+     "stable": [
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     "salarie": [
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     "salaire_median_18": null,
+     "parcours_disponibles": false,
+     "promos": [
+      "2021",
+      "2022"
+     ]
+    },
+    {
+     "id": "mathematique-physique",
+     "nom": "Mathematique physique",
+     "sortants": 10,
+     "stable": [
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     "salarie": [
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     "salaire_median_18": null,
+     "parcours_disponibles": false,
+     "promos": [
+      "2021",
+      "2022"
+     ]
+    },
+    {
+     "id": "biotechnologie-medicale-biotechnologie-vegetale-pharmacologie-medical-biotechnology-plant-biotechnology-pharmacology",
+     "nom": "Biotechnologie medicale-biotechnologie vegetale-pharmacologie/medical biotechnology-plant biotechnology-pharmacology",
+     "sortants": 10,
+     "stable": [
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     "salarie": [
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     "salaire_median_18": null,
+     "parcours_disponibles": false,
+     "promos": [
+      "2021",
+      "2022"
+     ]
+    },
+    {
+     "id": "eco-epidemiologie",
+     "nom": "Eco-epidemiologie",
+     "sortants": 10,
+     "stable": [
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     "salarie": [
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     "salaire_median_18": null,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "eau-environnement-oceanographie-water-environment-oceanography",
+     "nom": "Eau-environnement-oceanographie / water-environment-oceanography",
+     "sortants": 8,
+     "stable": [
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     "salarie": [
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     "salaire_median_18": null,
+     "parcours_disponibles": false,
+     "promos": [
+      "2021",
+      "2022"
+     ]
+    },
+    {
+     "id": "science-de-la-durabilite-sustainability-science",
+     "nom": "Science de la durabilite / sustainability science",
+     "sortants": 1,
+     "stable": [
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     "salarie": [
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     "salaire_median_18": null,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "space-observation-de-la-terre-astrophysique-ingenierie-des-satellites-space-earth-observation-astrophysics-satellite-technologies",
+     "nom": "Space (observation de la terre-astrophysique-ingenierie des satellites) / space (earth observation-astrophysics-satellite technologies)",
+     "sortants": 1,
+     "stable": [
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     "salarie": [
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     "salaire_median_18": null,
+     "parcours_disponibles": false
     }
-  ]
+   ]
+  },
+  {
+   "id": "deg",
+   "nom": "Droit, économie, gestion",
+   "stable": [
+    62.6,
+    68.8,
+    76.1,
+    78.0,
+    81.7
+   ],
+   "salarie": [
+    59.9,
+    68.8,
+    69.4,
+    71.3,
+    69.8
+   ],
+   "salaire_median_18": 2338,
+   "masters": [
+    {
+     "id": "marketing-vente",
+     "nom": "Marketing, vente",
+     "sortants": 2152,
+     "stable": [
+      66.0,
+      76.4,
+      83.8,
+      87.0,
+      89.5
+     ],
+     "salarie": [
+      59.2,
+      68.4,
+      69.5,
+      70.4,
+      69.0
+     ],
+     "salaire_median_18": 2210,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "management-et-administration-des-entreprises",
+     "nom": "Management et administration des entreprises",
+     "sortants": 1955,
+     "stable": [
+      74.4,
+      83.0,
+      88.1,
+      89.9,
+      91.9
+     ],
+     "salarie": [
+      63.5,
+      72.0,
+      73.0,
+      72.8,
+      72.6
+     ],
+     "salaire_median_18": 2510,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "monnaie-banque-finance-assurance",
+     "nom": "Monnaie, banque, finance, assurance",
+     "sortants": 1663,
+     "stable": [
+      78.0,
+      82.0,
+      87.4,
+      90.8,
+      92.0
+     ],
+     "salarie": [
+      64.9,
+      72.0,
+      73.5,
+      74.2,
+      73.0
+     ],
+     "salaire_median_18": 2620,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "droit-des-affaires",
+     "nom": "Droit des affaires",
+     "sortants": 1647,
+     "stable": [
+      62.3,
+      59.9,
+      70.7,
+      69.0,
+      80.5
+     ],
+     "salarie": [
+      49.4,
+      62.6,
+      62.7,
+      66.2,
+      61.9
+     ],
+     "salaire_median_18": 2220,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "finance",
+     "nom": "Finance",
+     "sortants": 1484,
+     "stable": [
+      79.3,
+      85.3,
+      90.7,
+      93.2,
+      91.9
+     ],
+     "salarie": [
+      60.0,
+      66.4,
+      66.9,
+      66.7,
+      66.8
+     ],
+     "salaire_median_18": 2670,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "management",
+     "nom": "Management",
+     "sortants": 1419,
+     "stable": [
+      69.5,
+      79.6,
+      84.6,
+      85.3,
+      87.2
+     ],
+     "salarie": [
+      60.8,
+      68.3,
+      69.6,
+      72.3,
+      71.2
+     ],
+     "salaire_median_18": 2340,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "management-et-commerce-international",
+     "nom": "Management et commerce international",
+     "sortants": 1415,
+     "stable": [
+      63.7,
+      71.2,
+      79.9,
+      84.4,
+      86.3
+     ],
+     "salarie": [
+      49.8,
+      56.5,
+      57.2,
+      57.4,
+      55.7
+     ],
+     "salaire_median_18": 2190,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "droit-public",
+     "nom": "Droit public",
+     "sortants": 1415,
+     "stable": [
+      35.4,
+      39.7,
+      47.3,
+      49.8,
+      56.3
+     ],
+     "salarie": [
+      64.5,
+      78.3,
+      78.0,
+      82.0,
+      79.6
+     ],
+     "salaire_median_18": 2100,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "comptabilite-controle-audit",
+     "nom": "Comptabilite-controle-audit",
+     "sortants": 1362,
+     "stable": [
+      92.5,
+      94.3,
+      96.1,
+      95.5,
+      96.1
+     ],
+     "salarie": [
+      76.8,
+      80.4,
+      80.8,
+      82.5,
+      81.2
+     ],
+     "salaire_median_18": 2270,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "gestion-des-ressources-humaines",
+     "nom": "Gestion des ressources humaines",
+     "sortants": 1286,
+     "stable": [
+      58.1,
+      69.5,
+      79.5,
+      82.5,
+      87.1
+     ],
+     "salarie": [
+      68.7,
+      76.7,
+      76.9,
+      77.4,
+      77.1
+     ],
+     "salaire_median_18": 2280,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "science-politique",
+     "nom": "Science politique",
+     "sortants": 994,
+     "stable": [
+      41.0,
+      44.2,
+      48.8,
+      49.4,
+      52.8
+     ],
+     "salarie": [
+      54.5,
+      63.8,
+      65.3,
+      70.0,
+      67.1
+     ],
+     "salaire_median_18": 2190,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "droit-prive",
+     "nom": "Droit prive",
+     "sortants": 978,
+     "stable": [
+      50.8,
+      55.7,
+      64.7,
+      64.0,
+      71.4
+     ],
+     "salarie": [
+      59.0,
+      67.4,
+      68.8,
+      72.9,
+      69.4
+     ],
+     "salaire_median_18": 1920,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "tourisme",
+     "nom": "Tourisme",
+     "sortants": 948,
+     "stable": [
+      49.9,
+      54.5,
+      67.3,
+      69.7,
+      75.7
+     ],
+     "salarie": [
+      53.9,
+      64.4,
+      59.4,
+      64.1,
+      58.4
+     ],
+     "salaire_median_18": 1860,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "gestion-de-production-logistique-achats",
+     "nom": "Gestion de production, logistique, achats",
+     "sortants": 903,
+     "stable": [
+      67.5,
+      77.7,
+      87.2,
+      89.6,
+      92.4
+     ],
+     "salarie": [
+      65.0,
+      74.8,
+      75.3,
+      76.8,
+      75.9
+     ],
+     "salaire_median_18": 2470,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "controle-de-gestion-et-audit-organisationnel",
+     "nom": "Controle de gestion et audit organisationnel",
+     "sortants": 873,
+     "stable": [
+      76.3,
+      84.5,
+      89.2,
+      92.2,
+      93.0
+     ],
+     "salarie": [
+      71.1,
+      74.6,
+      77.1,
+      76.5,
+      76.4
+     ],
+     "salaire_median_18": 2480,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "management-strategique",
+     "nom": "Management strategique",
+     "sortants": 752,
+     "stable": [
+      76.5,
+      82.0,
+      86.4,
+      89.9,
+      92.4
+     ],
+     "salarie": [
+      62.4,
+      74.0,
+      72.8,
+      74.0,
+      71.6
+     ],
+     "salaire_median_18": 2540,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "management-sectoriel",
+     "nom": "Management sectoriel",
+     "sortants": 697,
+     "stable": [
+      61.0,
+      71.6,
+      78.7,
+      79.3,
+      82.4
+     ],
+     "salarie": [
+      71.3,
+      77.2,
+      80.1,
+      83.1,
+      79.0
+     ],
+     "salaire_median_18": 2220,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "droit-social",
+     "nom": "Droit social",
+     "sortants": 649,
+     "stable": [
+      55.1,
+      67.0,
+      76.8,
+      80.3,
+      85.2
+     ],
+     "salarie": [
+      66.9,
+      83.8,
+      82.6,
+      82.1,
+      81.5
+     ],
+     "salaire_median_18": 2210,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "administration-publique",
+     "nom": "Administration publique",
+     "sortants": 593,
+     "stable": [
+      43.6,
+      45.6,
+      54.5,
+      57.2,
+      59.6
+     ],
+     "salarie": [
+      64.9,
+      72.6,
+      72.4,
+      77.0,
+      76.6
+     ],
+     "salaire_median_18": 2170,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "management-de-l-innovation",
+     "nom": "Management de l'innovation",
+     "sortants": 585,
+     "stable": [
+      64.0,
+      76.3,
+      82.8,
+      86.9,
+      88.7
+     ],
+     "salarie": [
+      57.4,
+      67.3,
+      73.2,
+      71.8,
+      72.7
+     ],
+     "salaire_median_18": 2350,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "droit",
+     "nom": "Droit",
+     "sortants": 544,
+     "stable": [
+      54.1,
+      54.3,
+      63.5,
+      65.2,
+      74.4
+     ],
+     "salarie": [
+      60.5,
+      69.6,
+      70.0,
+      75.0,
+      73.5
+     ],
+     "salaire_median_18": 2200,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "justice-proces-et-procedures",
+     "nom": "Justice, proces et procedures",
+     "sortants": 467,
+     "stable": [
+      47.3,
+      54.1,
+      62.3,
+      59.6,
+      69.2
+     ],
+     "salarie": [
+      62.5,
+      70.1,
+      70.8,
+      79.2,
+      75.6
+     ],
+     "salaire_median_18": 1790,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "economie-de-l-entreprise-et-des-marches",
+     "nom": "Economie de l'entreprise et des marches",
+     "sortants": 442,
+     "stable": [
+      70.7,
+      76.0,
+      82.8,
+      86.3,
+      86.3
+     ],
+     "salarie": [
+      61.1,
+      71.7,
+      71.2,
+      71.9,
+      73.2
+     ],
+     "salaire_median_18": 2460,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "management-des-systemes-d-information",
+     "nom": "Management des systemes d'information",
+     "sortants": 440,
+     "stable": [
+      85.5,
+      89.2,
+      94.2,
+      95.2,
+      95.2
+     ],
+     "salarie": [
+      67.5,
+      77.8,
+      78.0,
+      79.6,
+      80.0
+     ],
+     "salaire_median_18": 2450,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "relations-internationales",
+     "nom": "Relations internationales",
+     "sortants": 440,
+     "stable": [
+      37.2,
+      39.7,
+      46.8,
+      49.5,
+      53.8
+     ],
+     "salarie": [
+      48.9,
+      59.7,
+      60.2,
+      62.4,
+      61.5
+     ],
+     "salaire_median_18": 2350,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "entrepreneuriat-et-management-de-projets",
+     "nom": "Entrepreneuriat et management de projets",
+     "sortants": 431,
+     "stable": [
+      70.5,
+      79.5,
+      82.2,
+      85.6,
+      86.3
+     ],
+     "salarie": [
+      62.2,
+      70.0,
+      68.8,
+      72.3,
+      72.8
+     ],
+     "salaire_median_18": 2320,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "droit-penal-et-sciences-criminelles",
+     "nom": "Droit penal et sciences criminelles",
+     "sortants": 399,
+     "stable": [
+      40.2,
+      44.2,
+      58.7,
+      58.2,
+      65.5
+     ],
+     "salarie": [
+      49.9,
+      56.5,
+      64.8,
+      68.2,
+      61.5
+     ],
+     "salaire_median_18": 1830,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "administration-et-echanges-internationaux",
+     "nom": "Administration et echanges internationaux",
+     "sortants": 361,
+     "stable": [
+      60.2,
+      65.5,
+      70.1,
+      69.9,
+      75.6
+     ],
+     "salarie": [
+      48.8,
+      61.3,
+      60.7,
+      62.9,
+      60.7
+     ],
+     "salaire_median_18": 2210,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "economie-appliquee",
+     "nom": "Economie appliquee",
+     "sortants": 323,
+     "stable": [
+      50.0,
+      63.1,
+      69.5,
+      71.6,
+      71.5
+     ],
+     "salarie": [
+      50.8,
+      57.7,
+      61.7,
+      63.0,
+      61.7
+     ],
+     "salaire_median_18": 2350,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "droit-international-et-droit-europeen",
+     "nom": "Droit international et droit europeen",
+     "sortants": 319,
+     "stable": [
+      41.7,
+      40.4,
+      53.2,
+      55.9,
+      64.3
+     ],
+     "salarie": [
+      33.9,
+      50.7,
+      50.1,
+      50.5,
+      46.6
+     ],
+     "salaire_median_18": 2070,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "droit-de-l-entreprise",
+     "nom": "Droit de l'entreprise",
+     "sortants": 316,
+     "stable": [
+      57.2,
+      66.1,
+      74.3,
+      76.1,
+      83.7
+     ],
+     "salarie": [
+      61.4,
+      75.4,
+      71.7,
+      78.2,
+      76.6
+     ],
+     "salaire_median_18": 2080,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "administration-economique-et-sociale",
+     "nom": "Administration economique et sociale",
+     "sortants": 299,
+     "stable": [
+      50.8,
+      57.8,
+      65.3,
+      72.2,
+      76.2
+     ],
+     "salarie": [
+      65.2,
+      75.0,
+      76.0,
+      75.7,
+      77.0
+     ],
+     "salaire_median_18": 2100,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "gestion-de-patrimoine",
+     "nom": "Gestion de patrimoine",
+     "sortants": 298,
+     "stable": [
+      88.1,
+      89.8,
+      95.0,
+      97.7,
+      97.6
+     ],
+     "salarie": [
+      67.8,
+      72.5,
+      73.8,
+      71.5,
+      70.5
+     ],
+     "salaire_median_18": 2650,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "innovation-entreprise-et-societe",
+     "nom": "Innovation, entreprise et societe",
+     "sortants": 297,
+     "stable": [
+      72.5,
+      74.5,
+      83.7,
+      84.4,
+      86.7
+     ],
+     "salarie": [
+      53.9,
+      65.8,
+      68.1,
+      70.8,
+      70.8
+     ],
+     "salaire_median_18": 2510,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "droit-international",
+     "nom": "Droit international",
+     "sortants": 285,
+     "stable": [
+      38.1,
+      35.9,
+      46.5,
+      45.1,
+      55.1
+     ],
+     "salarie": [
+      36.8,
+      46.2,
+      46.9,
+      49.8,
+      47.9
+     ],
+     "salaire_median_18": 2260,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "economie-du-developpement",
+     "nom": "Economie du developpement",
+     "sortants": 269,
+     "stable": [
+      38.6,
+      45.6,
+      53.6,
+      57.3,
+      61.9
+     ],
+     "salarie": [
+      47.2,
+      50.4,
+      51.1,
+      52.2,
+      50.7
+     ],
+     "salaire_median_18": 2020,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "droit-du-patrimoine",
+     "nom": "Droit du patrimoine",
+     "sortants": 256,
+     "stable": [
+      56.8,
+      57.5,
+      67.2,
+      69.8,
+      71.2
+     ],
+     "salarie": [
+      68.8,
+      77.5,
+      75.6,
+      74.4,
+      74.0
+     ],
+     "salaire_median_18": 2000,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "droit-europeen",
+     "nom": "Droit europeen",
+     "sortants": 238,
+     "stable": [
+      33.7,
+      34.1,
+      44.2,
+      54.5,
+      58.5
+     ],
+     "salarie": [
+      38.7,
+      53.1,
+      56.8,
+      59.7,
+      53.5
+     ],
+     "salaire_median_18": 2140,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "econometrie-statistiques",
+     "nom": "Econometrie, statistiques",
+     "sortants": 235,
+     "stable": [
+      81.3,
+      85.5,
+      90.3,
+      91.6,
+      93.8
+     ],
+     "salarie": [
+      57.0,
+      72.7,
+      74.0,
+      75.2,
+      74.8
+     ],
+     "salaire_median_18": 2840,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "droit-de-la-sante",
+     "nom": "Droit de la sante",
+     "sortants": 234,
+     "stable": [
+      40.3,
+      51.4,
+      62.8,
+      69.4,
+      69.9
+     ],
+     "salarie": [
+      59.4,
+      76.9,
+      79.0,
+      75.6,
+      78.2
+     ],
+     "salaire_median_18": 2280,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "economie-de-l-environnement-de-l-energie-et-des-transports",
+     "nom": "Economie de l'environnement, de l'energie et des transports",
+     "sortants": 228,
+     "stable": [
+      62.1,
+      71.2,
+      77.1,
+      77.9,
+      79.0
+     ],
+     "salarie": [
+      57.9,
+      68.4,
+      67.1,
+      75.4,
+      77.2
+     ],
+     "salaire_median_18": 2550,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "economie",
+     "nom": "Economie",
+     "sortants": 224,
+     "stable": [
+      58.9,
+      73.2,
+      79.8,
+      78.8,
+      81.0
+     ],
+     "salarie": [
+      50.0,
+      56.0,
+      59.0,
+      60.4,
+      60.4
+     ],
+     "salaire_median_18": 2780,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "droit-du-numerique",
+     "nom": "Droit du numerique",
+     "sortants": 219,
+     "stable": [
+      59.4,
+      65.7,
+      71.8,
+      70.4,
+      75.7
+     ],
+     "salarie": [
+      58.5,
+      75.1,
+      69.3,
+      75.1,
+      75.1
+     ],
+     "salaire_median_18": 2530,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "economie-sociale-et-solidaire",
+     "nom": "Economie sociale et solidaire",
+     "sortants": 209,
+     "stable": [
+      59.4,
+      64.7,
+      67.3,
+      71.0,
+      78.2
+     ],
+     "salarie": [
+      66.0,
+      73.2,
+      77.5,
+      77.5,
+      72.2
+     ],
+     "salaire_median_18": 2070,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "analyse-et-politique-economique",
+     "nom": "Analyse et politique economique",
+     "sortants": 207,
+     "stable": [
+      46.9,
+      54.0,
+      61.3,
+      65.5,
+      67.2
+     ],
+     "salarie": [
+      47.3,
+      53.8,
+      52.9,
+      56.7,
+      56.7
+     ],
+     "salaire_median_18": 2330,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "droit-de-l-immobilier",
+     "nom": "Droit de l'immobilier",
+     "sortants": 199,
+     "stable": [
+      64.7,
+      67.1,
+      73.3,
+      76.4,
+      80.6
+     ],
+     "salarie": [
+      68.3,
+      80.1,
+      82.1,
+      82.1,
+      79.6
+     ],
+     "salaire_median_18": 2250,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "commerce-et-distribution",
+     "nom": "Commerce et distribution",
+     "sortants": 193,
+     "stable": [
+      70.8,
+      77.4,
+      86.4,
+      89.5,
+      90.6
+     ],
+     "salarie": [
+      67.4,
+      75.7,
+      72.5,
+      78.8,
+      77.2
+     ],
+     "salaire_median_18": 2230,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "management-public",
+     "nom": "Management public",
+     "sortants": 186,
+     "stable": [
+      44.4,
+      45.1,
+      55.5,
+      57.2,
+      58.1
+     ],
+     "salarie": [
+      66.7,
+      76.3,
+      78.5,
+      81.7,
+      79.6
+     ],
+     "salaire_median_18": 2120,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "intelligence-economique",
+     "nom": "Intelligence economique",
+     "sortants": 182,
+     "stable": [
+      63.0,
+      65.6,
+      69.9,
+      72.7,
+      77.6
+     ],
+     "salarie": [
+      55.0,
+      66.7,
+      67.2,
+      70.0,
+      68.3
+     ],
+     "salaire_median_18": 2530,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "politiques-publiques",
+     "nom": "Politiques publiques",
+     "sortants": 176,
+     "stable": [
+      47.5,
+      48.5,
+      56.6,
+      60.8,
+      65.9
+     ],
+     "salarie": [
+      56.2,
+      72.6,
+      72.1,
+      72.6,
+      75.4
+     ],
+     "salaire_median_18": 2420,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "management-des-pme-pmi",
+     "nom": "Management des pme-pmi",
+     "sortants": 151,
+     "stable": [
+      57.8,
+      71.2,
+      79.6,
+      83.8,
+      82.2
+     ],
+     "salarie": [
+      59.6,
+      68.9,
+      64.9,
+      69.5,
+      66.9
+     ],
+     "salaire_median_18": 2170,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "economie-des-organisations",
+     "nom": "Economie des organisations",
+     "sortants": 147,
+     "stable": [
+      57.0,
+      76.3,
+      79.0,
+      78.3,
+      82.2
+     ],
+     "salarie": [
+      58.5,
+      63.3,
+      71.4,
+      72.1,
+      68.7
+     ],
+     "salaire_median_18": 2140,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "economie-internationale",
+     "nom": "Economie internationale",
+     "sortants": 142,
+     "stable": [
+      69.8,
+      75.6,
+      76.8,
+      78.6,
+      82.1
+     ],
+     "salarie": [
+      44.4,
+      55.4,
+      55.4,
+      56.8,
+      56.8
+     ],
+     "salaire_median_18": 2510,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "droit-de-l-environnement-et-de-l-urbanisme",
+     "nom": "Droit de l'environnement et de l'urbanisme",
+     "sortants": 131,
+     "stable": [
+      27.9,
+      39.5,
+      36.7,
+      41.9,
+      48.0
+     ],
+     "salarie": [
+      51.9,
+      64.2,
+      73.1,
+      78.4,
+      74.6
+     ],
+     "salaire_median_18": 1950,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "economie-et-management-publics",
+     "nom": "Economie et management publics",
+     "sortants": 129,
+     "stable": [
+      39.7,
+      38.8,
+      56.1,
+      66.7,
+      68.7
+     ],
+     "salarie": [
+      52.7,
+      64.9,
+      62.6,
+      61.8,
+      63.4
+     ],
+     "salaire_median_18": 1970,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "droit-des-assurances",
+     "nom": "Droit des assurances",
+     "sortants": 126,
+     "stable": [
+      52.4,
+      66.1,
+      78.6,
+      88.6,
+      95.4
+     ],
+     "salarie": [
+      81.8,
+      88.2,
+      92.1,
+      89.8,
+      85.8
+     ],
+     "salaire_median_18": 2350,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "droit-notarial",
+     "nom": "Droit notarial",
+     "sortants": 123,
+     "stable": [
+      42.1,
+      48.0,
+      49.5,
+      48.4,
+      77.4
+     ],
+     "salarie": [
+      77.2,
+      81.3,
+      77.2,
+      74.0,
+      68.3
+     ],
+     "salaire_median_18": 1990,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "droit-civil",
+     "nom": "Droit civil",
+     "sortants": 114,
+     "stable": [
+      39.8,
+      61.2,
+      65.2,
+      73.3,
+      71.4
+     ],
+     "salarie": [
+      72.8,
+      74.6,
+      78.1,
+      75.4,
+      79.8
+     ],
+     "salaire_median_18": 1850,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "droit-des-collectivites-territoriales",
+     "nom": "Droit des collectivites territoriales",
+     "sortants": 96,
+     "stable": [
+      21.7,
+      23.8,
+      28.2,
+      36.7,
+      44.9
+     ],
+     "salarie": [
+      62.5,
+      82.5,
+      80.4,
+      81.4,
+      80.4
+     ],
+     "salaire_median_18": 1960,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "etudes-du-developpement",
+     "nom": "Etudes du developpement",
+     "sortants": 93,
+     "stable": [
+      31.7,
+      45.8,
+      48.0,
+      55.6,
+      54.0
+     ],
+     "salarie": [
+      44.1,
+      50.5,
+      52.6,
+      56.8,
+      52.6
+     ],
+     "salaire_median_18": 2060,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "geopolitique",
+     "nom": "Geopolitique",
+     "sortants": 92,
+     "stable": [
+      34.0,
+      42.6,
+      46.1,
+      44.8,
+      44.8
+     ],
+     "salarie": [
+      51.1,
+      66.3,
+      70.7,
+      72.8,
+      72.8
+     ],
+     "salaire_median_18": 2250,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "droit-fiscal",
+     "nom": "Droit fiscal",
+     "sortants": 91,
+     "stable": [
+      52.9,
+      45.6,
+      61.4,
+      56.1,
+      81.8
+     ],
+     "salarie": [
+      37.4,
+      59.4,
+      45.8,
+      59.4,
+      57.3
+     ],
+     "salaire_median_18": 2230,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "droit-des-libertes",
+     "nom": "Droit des libertes",
+     "sortants": 91,
+     "stable": [
+      26.5,
+      34.0,
+      50.0,
+      48.1,
+      60.4
+     ],
+     "salarie": [
+      53.9,
+      51.1,
+      56.5,
+      56.5,
+      57.6
+     ],
+     "salaire_median_18": 1880,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "droit-bancaire-et-financier",
+     "nom": "Droit bancaire et financier",
+     "sortants": 88,
+     "stable": [
+      82.0,
+      64.3,
+      84.1,
+      73.8,
+      88.2
+     ],
+     "salarie": [
+      69.3,
+      80.8,
+      66.3,
+      80.8,
+      73.1
+     ],
+     "salaire_median_18": 2570,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "droit-de-la-propriete-intellectuelle",
+     "nom": "Droit de la propriete intellectuelle",
+     "sortants": 88,
+     "stable": [
+      54.8,
+      36.5,
+      48.1,
+      56.0,
+      68.1
+     ],
+     "salarie": [
+      35.2,
+      65.5,
+      69.9,
+      66.4,
+      63.7
+     ],
+     "salaire_median_18": 1990,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "sciences-economiques-et-sociales",
+     "nom": "Sciences economiques et sociales",
+     "sortants": 79,
+     "stable": [
+      43.2,
+      49.0,
+      55.2,
+      63.3,
+      72.1
+     ],
+     "salarie": [
+      46.8,
+      64.6,
+      73.4,
+      76.0,
+      77.2
+     ],
+     "salaire_median_18": 2100,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "etudes-du-developpement-et-de-l-environnement",
+     "nom": "Etudes du developpement et de l'environnement",
+     "sortants": 79,
+     "stable": [
+      38.6,
+      46.8,
+      54.7,
+      63.8,
+      64.6
+     ],
+     "salarie": [
+      55.7,
+      59.5,
+      67.1,
+      59.5,
+      60.8
+     ],
+     "salaire_median_18": 2220,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "economie-du-travail-et-des-ressources-humaines",
+     "nom": "Economie du travail et des ressources humaines",
+     "sortants": 78,
+     "stable": [
+      45.0,
+      60.0,
+      71.7,
+      82.5,
+      84.2
+     ],
+     "salarie": [
+      76.9,
+      76.9,
+      76.9,
+      73.1,
+      73.1
+     ],
+     "salaire_median_18": 2070,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "droit-francais-droits-etrangers",
+     "nom": "Droit francais-droits etrangers",
+     "sortants": 71,
+     "stable": [
+      40.0,
+      43.8,
+      42.1,
+      52.9,
+      47.1
+     ],
+     "salarie": [
+      14.1,
+      21.3,
+      25.3,
+      22.7,
+      22.7
+     ],
+     "salaire_median_18": null,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "economie-et-pilotage-des-entreprises",
+     "nom": "Economie et pilotage des entreprises",
+     "sortants": 71,
+     "stable": [
+      65.9,
+      73.7,
+      88.5,
+      90.7,
+      90.7
+     ],
+     "salarie": [
+      62.0,
+      80.3,
+      73.2,
+      76.1,
+      76.1
+     ],
+     "salaire_median_18": 2350,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "histoire-du-droit-et-des-institutions",
+     "nom": "Histoire du droit et des institutions",
+     "sortants": 58,
+     "stable": [
+      50.0,
+      52.6,
+      60.5,
+      63.0,
+      71.1
+     ],
+     "salarie": [
+      58.6,
+      64.4,
+      72.9,
+      78.0,
+      76.3
+     ],
+     "salaire_median_18": 1660,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "droit-public-des-affaires",
+     "nom": "Droit public des affaires",
+     "sortants": 48,
+     "stable": [
+      23.5,
+      32.6,
+      42.5,
+      45.2,
+      41.5
+     ],
+     "salarie": [
+      70.8,
+      86.0,
+      80.0,
+      84.0,
+      82.0
+     ],
+     "salaire_median_18": 1980,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "economie-et-gestion-de-la-sante",
+     "nom": "Economie et gestion de la sante",
+     "sortants": 46,
+     "stable": [
+      69.7,
+      77.8,
+      87.9,
+      79.4,
+      76.7
+     ],
+     "salarie": [
+      71.7,
+      78.3,
+      71.7,
+      73.9,
+      65.2
+     ],
+     "salaire_median_18": 2910,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "economie-politique-et-institutions",
+     "nom": "Economie politique et institutions",
+     "sortants": 44,
+     "stable": [
+      33.3,
+      37.9,
+      57.7,
+      75.0,
+      67.9
+     ],
+     "salarie": [
+      47.7,
+      65.9,
+      59.1,
+      54.5,
+      63.6
+     ],
+     "salaire_median_18": 2320,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "statistique-et-economie-du-risque",
+     "nom": "Statistique et economie du risque",
+     "sortants": 43,
+     "stable": [
+      59.1,
+      70.8,
+      77.8,
+      84.6,
+      84.6
+     ],
+     "salarie": [
+      51.2,
+      55.8,
+      62.8,
+      60.5,
+      60.5
+     ],
+     "salaire_median_18": 2760,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "administration-et-liquidation-d-entreprises-en-difficulte",
+     "nom": "Administration et liquidation d'entreprises en difficulte",
+     "sortants": 43,
+     "stable": [
+      85.7,
+      69.2,
+      90.9,
+      80.6,
+      91.2
+     ],
+     "salarie": [
+      65.1,
+      86.7,
+      73.3,
+      80.0,
+      75.6
+     ],
+     "salaire_median_18": 2510,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "droit-de-la-propriete-intellectuelle-et-du-numerique",
+     "nom": "Droit de la propriete intellectuelle et du numerique",
+     "sortants": 38,
+     "stable": [
+      42.9,
+      33.3,
+      44.0,
+      44.4,
+      52.0
+     ],
+     "salarie": [
+      55.3,
+      75.0,
+      62.5,
+      67.5,
+      62.5
+     ],
+     "salaire_median_18": 2100,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "etudes-politiques",
+     "nom": "Etudes politiques",
+     "sortants": 38,
+     "stable": [
+      38.5,
+      46.7,
+      55.6,
+      66.7,
+      63.2
+     ],
+     "salarie": [
+      34.2,
+      39.5,
+      47.4,
+      47.4,
+      50.0
+     ],
+     "salaire_median_18": null,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "economie-industrielle-et-des-reseaux",
+     "nom": "Economie industrielle et des reseaux",
+     "sortants": 36,
+     "stable": [
+      37.5,
+      66.7,
+      78.6,
+      80.0,
+      78.6
+     ],
+     "salarie": [
+      22.2,
+      41.7,
+      38.9,
+      41.7,
+      38.9
+     ],
+     "salaire_median_18": null,
+     "parcours_disponibles": false,
+     "promos": [
+      "2021",
+      "2022"
+     ]
+    },
+    {
+     "id": "systemes-juridiques-et-droits-de-l-homme",
+     "nom": "Systemes juridiques et droits de l'homme",
+     "sortants": 35,
+     "stable": [
+      43.8,
+      30.0,
+      35.0,
+      50.0,
+      61.9
+     ],
+     "salarie": [
+      45.7,
+      57.1,
+      57.1,
+      62.9,
+      60.0
+     ],
+     "salaire_median_18": null,
+     "parcours_disponibles": false,
+     "promos": [
+      "2021",
+      "2022"
+     ]
+    },
+    {
+     "id": "droit-des-activites-maritimes",
+     "nom": "Droit des activites maritimes",
+     "sortants": 34,
+     "stable": [
+      18.8,
+      46.1,
+      59.3,
+      63.0,
+      66.7
+     ],
+     "salarie": [
+      47.1,
+      76.5,
+      79.4,
+      79.4,
+      79.4
+     ],
+     "salaire_median_18": null,
+     "parcours_disponibles": false,
+     "promos": [
+      "2021",
+      "2022"
+     ]
+    },
+    {
+     "id": "master-integre-franco-allemand-en-management",
+     "nom": "Master integre franco-allemand en management",
+     "sortants": 32,
+     "stable": [
+      40.0,
+      40.0,
+      100.0,
+      100.0,
+      100.0
+     ],
+     "salarie": [
+      15.6,
+      15.6,
+      12.5,
+      12.5,
+      15.6
+     ],
+     "salaire_median_18": null,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "finances-publiques",
+     "nom": "Finances publiques",
+     "sortants": 31,
+     "stable": [
+      70.0,
+      66.7,
+      80.0,
+      71.4,
+      71.4
+     ],
+     "salarie": [
+      64.5,
+      77.4,
+      80.7,
+      90.3,
+      90.3
+     ],
+     "salaire_median_18": 2570,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "droit-compare",
+     "nom": "Droit compare",
+     "sortants": 29,
+     "stable": [
+      71.4,
+      54.5,
+      66.7,
+      58.3,
+      66.7
+     ],
+     "salarie": [
+      24.1,
+      36.7,
+      30.0,
+      40.0,
+      30.0
+     ],
+     "salaire_median_18": null,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "droit-de-l-economie",
+     "nom": "Droit de l'economie",
+     "sortants": 28,
+     "stable": [
+      40.0,
+      50.0,
+      68.8,
+      55.0,
+      68.8
+     ],
+     "salarie": [
+      53.6,
+      62.1,
+      55.2,
+      69.0,
+      55.2
+     ],
+     "salaire_median_18": null,
+     "parcours_disponibles": false,
+     "promos": [
+      "2021",
+      "2022"
+     ]
+    },
+    {
+     "id": "economie-de-la-sante",
+     "nom": "Economie de la sante",
+     "sortants": 22,
+     "stable": [
+      57.1,
+      58.8,
+      71.4,
+      75.0,
+      78.6
+     ],
+     "salarie": [
+      63.6,
+      73.9,
+      60.9,
+      52.2,
+      60.9
+     ],
+     "salaire_median_18": null,
+     "parcours_disponibles": false,
+     "promos": [
+      "2021",
+      "2022"
+     ]
+    },
+    {
+     "id": "management-des-organisations-de-sante",
+     "nom": "Management des organisations de sante",
+     "sortants": 22,
+     "stable": [
+      73.3,
+      88.2,
+      79.0,
+      83.3,
+      72.2
+     ],
+     "salarie": [
+      68.2,
+      77.3,
+      86.4,
+      81.8,
+      81.8
+     ],
+     "salaire_median_18": null,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "economie-du-droit",
+     "nom": "Economie du droit",
+     "sortants": 21,
+     "stable": [
+      25.0,
+      33.3,
+      63.6,
+      85.7,
+      84.6
+     ],
+     "salarie": [
+      38.1,
+      57.1,
+      52.4,
+      66.7,
+      61.9
+     ],
+     "salaire_median_18": null,
+     "parcours_disponibles": false,
+     "promos": [
+      "2021",
+      "2022"
+     ]
+    },
+    {
+     "id": "droit-des-affaires-franco-asiatiques",
+     "nom": "Droit des affaires franco-asiatiques",
+     "sortants": 18,
+     "stable": [
+      null,
+      55.6,
+      40.0,
+      60.0,
+      62.5
+     ],
+     "salarie": [
+      null,
+      45.0,
+      50.0,
+      25.0,
+      40.0
+     ],
+     "salaire_median_18": null,
+     "parcours_disponibles": false,
+     "promos": [
+      "2021",
+      "2022"
+     ]
+    },
+    {
+     "id": "droit-de-l-environnement",
+     "nom": "Droit de l'environnement",
+     "sortants": 11,
+     "stable": [
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     "salarie": [
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     "salaire_median_18": null,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "juriste-europeen",
+     "nom": "Juriste europeen",
+     "sortants": 7,
+     "stable": [
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     "salarie": [
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     "salaire_median_18": null,
+     "parcours_disponibles": false,
+     "promos": [
+      "2021",
+      "2022"
+     ]
+    },
+    {
+     "id": "politiques-comparees",
+     "nom": "Politiques comparees",
+     "sortants": 7,
+     "stable": [
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     "salarie": [
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     "salaire_median_18": null,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "administration-de-la-sante",
+     "nom": "Administration de la sante",
+     "sortants": 7,
+     "stable": [
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     "salarie": [
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     "salaire_median_18": null,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "master-integre-franco-allemand-en-droit-de-l-entreprise",
+     "nom": "Master integre franco-allemand en droit de l'entreprise",
+     "sortants": 6,
+     "stable": [
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     "salarie": [
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     "salaire_median_18": null,
+     "parcours_disponibles": false,
+     "promos": [
+      "2021",
+      "2022"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lla",
+   "nom": "Lettres, langues, arts",
+   "stable": [
+    44.4,
+    51.5,
+    57.7,
+    60.7,
+    65.5
+   ],
+   "salarie": [
+    47.5,
+    54.1,
+    54.3,
+    55.6,
+    53.4
+   ],
+   "salaire_median_18": 1924,
+   "masters": [
+    {
+     "id": "langues-etrangeres-appliquees",
+     "nom": "Langues etrangeres appliquees",
+     "sortants": 1909,
+     "stable": [
+      54.0,
+      63.5,
+      72.5,
+      75.3,
+      78.8
+     ],
+     "salarie": [
+      52.3,
+      61.0,
+      59.0,
+      60.0,
+      57.8
+     ],
+     "salaire_median_18": 2020,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "langues-litteratures-et-civilisations-etrangeres-et-regionales",
+     "nom": "Langues, litteratures et civilisations etrangeres et regionales",
+     "sortants": 1083,
+     "stable": [
+      50.7,
+      52.3,
+      55.9,
+      57.9,
+      62.9
+     ],
+     "salarie": [
+      45.5,
+      50.8,
+      50.4,
+      53.0,
+      50.9
+     ],
+     "salaire_median_18": 1760,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "etudes-europeennes-et-internationales",
+     "nom": "Etudes europeennes et internationales",
+     "sortants": 696,
+     "stable": [
+      41.9,
+      45.4,
+      51.9,
+      56.6,
+      62.9
+     ],
+     "salarie": [
+      46.0,
+      57.0,
+      56.8,
+      60.0,
+      57.9
+     ],
+     "salaire_median_18": 2120,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "lettres",
+     "nom": "Lettres",
+     "sortants": 588,
+     "stable": [
+      42.5,
+      46.4,
+      52.5,
+      59.4,
+      61.5
+     ],
+     "salarie": [
+      48.0,
+      53.7,
+      54.5,
+      57.6,
+      56.9
+     ],
+     "salaire_median_18": 1800,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "sciences-du-langage",
+     "nom": "Sciences du langage",
+     "sortants": 572,
+     "stable": [
+      45.4,
+      47.5,
+      52.3,
+      51.6,
+      54.9
+     ],
+     "salarie": [
+      42.0,
+      44.4,
+      46.0,
+      43.5,
+      42.9
+     ],
+     "salaire_median_18": 1840,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "cinema-et-audiovisuel",
+     "nom": "Cinema et audiovisuel",
+     "sortants": 532,
+     "stable": [
+      34.1,
+      36.8,
+      44.7,
+      45.4,
+      52.4
+     ],
+     "salarie": [
+      49.1,
+      54.5,
+      56.0,
+      59.7,
+      53.8
+     ],
+     "salaire_median_18": 1670,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "langues-et-societes",
+     "nom": "Langues et societes",
+     "sortants": 429,
+     "stable": [
+      45.1,
+      50.4,
+      54.2,
+      55.7,
+      65.3
+     ],
+     "salarie": [
+      45.0,
+      52.4,
+      52.7,
+      54.5,
+      52.2
+     ],
+     "salaire_median_18": 1810,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "traduction-et-interpretation",
+     "nom": "Traduction et interpretation",
+     "sortants": 419,
+     "stable": [
+      51.0,
+      59.5,
+      67.6,
+      69.4,
+      77.3
+     ],
+     "salarie": [
+      37.0,
+      40.9,
+      43.0,
+      43.3,
+      42.8
+     ],
+     "salaire_median_18": 1880,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "francais-langue-etrangere",
+     "nom": "Francais langue etrangere",
+     "sortants": 386,
+     "stable": [
+      23.9,
+      25.9,
+      30.6,
+      35.0,
+      48.3
+     ],
+     "salarie": [
+      40.2,
+      42.0,
+      40.7,
+      42.2,
+      38.6
+     ],
+     "salaire_median_18": 1700,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "arts-lettres-et-civilisations",
+     "nom": "Arts, lettres et civilisations",
+     "sortants": 308,
+     "stable": [
+      33.5,
+      39.4,
+      43.7,
+      48.0,
+      56.2
+     ],
+     "salarie": [
+      56.2,
+      62.7,
+      61.7,
+      63.6,
+      62.3
+     ],
+     "salaire_median_18": 1630,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "didactique-des-langues",
+     "nom": "Didactique des langues",
+     "sortants": 291,
+     "stable": [
+      32.5,
+      38.7,
+      42.7,
+      39.9,
+      50.0
+     ],
+     "salarie": [
+      42.3,
+      42.6,
+      42.6,
+      45.7,
+      41.2
+     ],
+     "salaire_median_18": 1960,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "design",
+     "nom": "Design",
+     "sortants": 286,
+     "stable": [
+      48.8,
+      59.8,
+      68.5,
+      75.9,
+      76.2
+     ],
+     "salarie": [
+      56.6,
+      62.1,
+      61.8,
+      56.2,
+      56.9
+     ],
+     "salaire_median_18": 1960,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "arts",
+     "nom": "Arts",
+     "sortants": 258,
+     "stable": [
+      28.6,
+      33.5,
+      44.6,
+      44.1,
+      49.7
+     ],
+     "salarie": [
+      51.5,
+      61.2,
+      57.4,
+      58.9,
+      57.0
+     ],
+     "salaire_median_18": 1620,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "creation-numerique",
+     "nom": "Creation numerique",
+     "sortants": 222,
+     "stable": [
+      49.5,
+      55.8,
+      63.3,
+      70.4,
+      73.4
+     ],
+     "salarie": [
+      41.0,
+      53.8,
+      57.4,
+      56.0,
+      55.6
+     ],
+     "salaire_median_18": 1940,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "arts-plastiques",
+     "nom": "Arts plastiques",
+     "sortants": 178,
+     "stable": [
+      36.8,
+      47.4,
+      45.0,
+      54.3,
+      59.0
+     ],
+     "salarie": [
+      42.7,
+      43.8,
+      44.9,
+      45.5,
+      43.8
+     ],
+     "salaire_median_18": 1630,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "arts-de-la-scene-et-du-spectacle-vivant",
+     "nom": "Arts de la scene et du spectacle vivant",
+     "sortants": 173,
+     "stable": [
+      27.1,
+      24.1,
+      29.6,
+      32.0,
+      39.6
+     ],
+     "salarie": [
+      61.9,
+      62.4,
+      62.4,
+      59.5,
+      55.5
+     ],
+     "salaire_median_18": 1620,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "musicologie",
+     "nom": "Musicologie",
+     "sortants": 140,
+     "stable": [
+      32.4,
+      34.9,
+      43.0,
+      48.6,
+      48.7
+     ],
+     "salarie": [
+      52.9,
+      58.9,
+      56.0,
+      52.5,
+      55.3
+     ],
+     "salaire_median_18": 1810,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "etudes-culturelles",
+     "nom": "Etudes culturelles",
+     "sortants": 115,
+     "stable": [
+      33.3,
+      45.2,
+      43.9,
+      39.1,
+      47.5
+     ],
+     "salarie": [
+      41.7,
+      53.9,
+      49.6,
+      60.0,
+      51.3
+     ],
+     "salaire_median_18": 1650,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "histoire-de-l-art-et-archeologie",
+     "nom": "Histoire de l'art et archeologie",
+     "sortants": 99,
+     "stable": [
+      34.0,
+      40.7,
+      52.3,
+      50.7,
+      62.9
+     ],
+     "salarie": [
+      47.5,
+      58.4,
+      64.4,
+      68.3,
+      61.4
+     ],
+     "salaire_median_18": 1860,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "industries-culturelles",
+     "nom": "Industries culturelles",
+     "sortants": 98,
+     "stable": [
+      37.2,
+      50.0,
+      56.7,
+      66.7,
+      71.4
+     ],
+     "salarie": [
+      52.0,
+      50.0,
+      60.0,
+      57.0,
+      56.0
+     ],
+     "salaire_median_18": 1930,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "lettres-et-humanites",
+     "nom": "Lettres et humanites",
+     "sortants": 95,
+     "stable": [
+      34.0,
+      47.4,
+      54.4,
+      51.6,
+      67.3
+     ],
+     "salarie": [
+      55.8,
+      60.0,
+      60.0,
+      65.3,
+      54.7
+     ],
+     "salaire_median_18": 1640,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "theatre",
+     "nom": "Theatre",
+     "sortants": 86,
+     "stable": [
+      20.8,
+      22.2,
+      32.6,
+      34.9,
+      29.8
+     ],
+     "salarie": [
+      55.8,
+      52.3,
+      57.0,
+      50.0,
+      54.6
+     ],
+     "salaire_median_18": 1790,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "humanites-et-industries-creatives",
+     "nom": "Humanites et industries creatives",
+     "sortants": 86,
+     "stable": [
+      52.1,
+      61.9,
+      69.7,
+      73.0,
+      71.7
+     ],
+     "salarie": [
+      55.8,
+      73.3,
+      76.7,
+      73.3,
+      69.8
+     ],
+     "salaire_median_18": 2020,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "traitement-automatique-des-langues",
+     "nom": "Traitement automatique des langues",
+     "sortants": 66,
+     "stable": [
+      73.7,
+      84.6,
+      82.1,
+      89.3,
+      87.5
+     ],
+     "salarie": [
+      28.8,
+      37.7,
+      40.6,
+      40.6,
+      46.4
+     ],
+     "salaire_median_18": 2240,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "mode",
+     "nom": "Mode",
+     "sortants": 52,
+     "stable": [
+      41.4,
+      74.3,
+      85.3,
+      78.4,
+      81.6
+     ],
+     "salarie": [
+      55.8,
+      66.0,
+      64.2,
+      69.8,
+      71.7
+     ],
+     "salaire_median_18": 2080,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "conservation-restauration-des-biens-culturels",
+     "nom": "Conservation-restauration des biens culturels",
+     "sortants": 44,
+     "stable": [
+      43.5,
+      38.1,
+      30.0,
+      34.8,
+      42.1
+     ],
+     "salarie": [
+      52.3,
+      47.7,
+      45.5,
+      52.3,
+      43.2
+     ],
+     "salaire_median_18": null,
+     "parcours_disponibles": false,
+     "promos": [
+      "2021",
+      "2022"
+     ]
+    },
+    {
+     "id": "litterature-generale-et-comparee",
+     "nom": "Litterature generale et comparee",
+     "sortants": 41,
+     "stable": [
+      35.7,
+      52.6,
+      52.6,
+      52.6,
+      55.0
+     ],
+     "salarie": [
+      34.1,
+      46.3,
+      46.3,
+      46.3,
+      48.8
+     ],
+     "salaire_median_18": null,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "humanites-et-management",
+     "nom": "Humanites et management",
+     "sortants": 41,
+     "stable": [
+      60.9,
+      78.6,
+      96.7,
+      89.7,
+      89.7
+     ],
+     "salarie": [
+      56.1,
+      68.3,
+      73.2,
+      70.7,
+      70.7
+     ],
+     "salaire_median_18": null,
+     "parcours_disponibles": false,
+     "promos": [
+      "2021",
+      "2022"
+     ]
+    },
+    {
+     "id": "creation-artistique",
+     "nom": "Creation artistique",
+     "sortants": 40,
+     "stable": [
+      23.8,
+      39.1,
+      52.4,
+      38.1,
+      43.5
+     ],
+     "salarie": [
+      52.5,
+      57.5,
+      52.5,
+      52.5,
+      57.5
+     ],
+     "salaire_median_18": 1700,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "langues-et-commerce-international",
+     "nom": "Langues et commerce international",
+     "sortants": 35,
+     "stable": [
+      76.5,
+      80.0,
+      95.2,
+      81.8,
+      90.0
+     ],
+     "salarie": [
+      48.6,
+      67.6,
+      56.8,
+      59.5,
+      54.0
+     ],
+     "salaire_median_18": 2520,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "creation-litteraire",
+     "nom": "Creation litteraire",
+     "sortants": 34,
+     "stable": [
+      23.5,
+      31.2,
+      26.7,
+      41.2,
+      57.1
+     ],
+     "salarie": [
+      50.0,
+      47.1,
+      44.1,
+      50.0,
+      41.2
+     ],
+     "salaire_median_18": null,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "lettres-et-langues",
+     "nom": "Lettres et langues",
+     "sortants": 23,
+     "stable": [
+      30.0,
+      41.7,
+      29.4,
+      23.1,
+      61.5
+     ],
+     "salarie": [
+      43.5,
+      50.0,
+      70.8,
+      54.2,
+      54.2
+     ],
+     "salaire_median_18": null,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "humanites",
+     "nom": "Humanites",
+     "sortants": 20,
+     "stable": [
+      66.7,
+      50.0,
+      50.0,
+      62.5,
+      62.5
+     ],
+     "salarie": [
+      30.0,
+      40.0,
+      40.0,
+      40.0,
+      40.0
+     ],
+     "salaire_median_18": null,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "danse",
+     "nom": "Danse",
+     "sortants": 18,
+     "stable": [
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     "salarie": [
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     "salaire_median_18": null,
+     "parcours_disponibles": false,
+     "promos": [
+      "2021",
+      "2022"
+     ]
+    },
+    {
+     "id": "arts-technologies-creation",
+     "nom": "Arts, technologies, creation",
+     "sortants": 17,
+     "stable": [
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     "salarie": [
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     "salaire_median_18": null,
+     "parcours_disponibles": false,
+     "promos": [
+      "2021",
+      "2022"
+     ]
+    },
+    {
+     "id": "lettres-et-creation-litteraire",
+     "nom": "Lettres et creation litteraire",
+     "sortants": 12,
+     "stable": [
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     "salarie": [
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     "salaire_median_18": null,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "theologie-catholique",
+     "nom": "Theologie catholique",
+     "sortants": 9,
+     "stable": [
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     "salarie": [
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     "salaire_median_18": null,
+     "parcours_disponibles": false,
+     "promos": [
+      "2021",
+      "2022"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "shs",
+   "nom": "Sciences humaines et sociales",
+   "stable": [
+    41.6,
+    47.4,
+    54.9,
+    58.7,
+    63.6
+   ],
+   "salarie": [
+    60.1,
+    71.1,
+    70.4,
+    72.4,
+    70.3
+   ],
+   "salaire_median_18": 2054,
+   "masters": [
+    {
+     "id": "psychologie",
+     "nom": "Psychologie",
+     "sortants": 1457,
+     "stable": [
+      42.5,
+      50.0,
+      60.5,
+      64.5,
+      70.1
+     ],
+     "salarie": [
+      67.0,
+      77.2,
+      75.8,
+      76.1,
+      75.0
+     ],
+     "salaire_median_18": 2120,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "information-communication",
+     "nom": "Information, communication",
+     "sortants": 1449,
+     "stable": [
+      43.3,
+      51.9,
+      60.7,
+      64.3,
+      68.9
+     ],
+     "salarie": [
+      53.9,
+      65.7,
+      66.0,
+      68.5,
+      67.1
+     ],
+     "salaire_median_18": 2010,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "urbanisme-et-amenagement",
+     "nom": "Urbanisme et amenagement",
+     "sortants": 868,
+     "stable": [
+      40.2,
+      45.7,
+      53.8,
+      60.2,
+      61.8
+     ],
+     "salarie": [
+      60.7,
+      72.0,
+      74.7,
+      75.5,
+      74.1
+     ],
+     "salaire_median_18": 2100,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "histoire",
+     "nom": "Histoire",
+     "sortants": 728,
+     "stable": [
+      34.4,
+      33.6,
+      38.3,
+      40.7,
+      46.3
+     ],
+     "salarie": [
+      56.3,
+      65.0,
+      62.9,
+      67.2,
+      66.7
+     ],
+     "salaire_median_18": 1780,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "geographie-amenagement-environnement-et-developpement",
+     "nom": "Geographie, amenagement, environnement et developpement",
+     "sortants": 710,
+     "stable": [
+      36.2,
+      42.2,
+      49.0,
+      50.8,
+      56.0
+     ],
+     "salarie": [
+      57.9,
+      72.6,
+      72.5,
+      72.5,
+      70.8
+     ],
+     "salaire_median_18": 1980,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "sciences-de-l-education",
+     "nom": "Sciences de l'education",
+     "sortants": 698,
+     "stable": [
+      42.4,
+      46.6,
+      56.9,
+      59.3,
+      64.8
+     ],
+     "salarie": [
+      65.9,
+      74.6,
+      72.8,
+      74.6,
+      72.1
+     ],
+     "salaire_median_18": 1880,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "histoire-civilisations-patrimoine",
+     "nom": "Histoire, civilisations, patrimoine",
+     "sortants": 644,
+     "stable": [
+      22.5,
+      23.7,
+      33.0,
+      38.0,
+      43.2
+     ],
+     "salarie": [
+      51.7,
+      65.5,
+      60.1,
+      69.5,
+      64.5
+     ],
+     "salaire_median_18": 1690,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "psychologie-clinique-psychopathologie-et-psychologie-de-la-sante",
+     "nom": "Psychologie clinique, psychopathologie et psychologie de la sante",
+     "sortants": 637,
+     "stable": [
+      45.9,
+      56.5,
+      67.4,
+      70.2,
+      76.3
+     ],
+     "salarie": [
+      72.8,
+      81.6,
+      82.0,
+      82.1,
+      76.8
+     ],
+     "salaire_median_18": 2210,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "gestion-de-l-environnement",
+     "nom": "Gestion de l'environnement",
+     "sortants": 627,
+     "stable": [
+      40.5,
+      52.5,
+      57.7,
+      60.7,
+      65.1
+     ],
+     "salarie": [
+      58.2,
+      71.1,
+      70.2,
+      72.2,
+      69.0
+     ],
+     "salaire_median_18": 2030,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "sociologie",
+     "nom": "Sociologie",
+     "sortants": 593,
+     "stable": [
+      39.6,
+      42.9,
+      47.1,
+      48.0,
+      51.0
+     ],
+     "salarie": [
+      55.0,
+      65.4,
+      66.0,
+      68.6,
+      67.2
+     ],
+     "salaire_median_18": 1880,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "direction-de-projets-ou-etablissements-culturels",
+     "nom": "Direction de projets ou etablissements culturels",
+     "sortants": 578,
+     "stable": [
+      28.8,
+      35.0,
+      42.2,
+      47.8,
+      56.2
+     ],
+     "salarie": [
+      55.2,
+      70.0,
+      68.3,
+      73.3,
+      67.8
+     ],
+     "salaire_median_18": 1690,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "sciences-sociales",
+     "nom": "Sciences sociales",
+     "sortants": 570,
+     "stable": [
+      45.0,
+      49.6,
+      55.5,
+      60.8,
+      65.6
+     ],
+     "salarie": [
+      59.3,
+      72.3,
+      74.8,
+      75.1,
+      72.3
+     ],
+     "salaire_median_18": 2010,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "psychologie-psychopathologie-clinique-psychanalytique",
+     "nom": "Psychologie:psychopathologie clinique psychanalytique",
+     "sortants": 535,
+     "stable": [
+      42.2,
+      45.6,
+      55.3,
+      63.9,
+      68.2
+     ],
+     "salarie": [
+      65.6,
+      78.7,
+      78.1,
+      77.6,
+      74.8
+     ],
+     "salaire_median_18": 2250,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "risques-et-environnement",
+     "nom": "Risques et environnement",
+     "sortants": 525,
+     "stable": [
+      60.1,
+      69.9,
+      75.7,
+      78.8,
+      82.3
+     ],
+     "salarie": [
+      65.9,
+      73.8,
+      77.4,
+      78.8,
+      78.4
+     ],
+     "salaire_median_18": 2290,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "philosophie",
+     "nom": "Philosophie",
+     "sortants": 432,
+     "stable": [
+      48.5,
+      49.3,
+      53.1,
+      56.8,
+      57.3
+     ],
+     "salarie": [
+      47.2,
+      50.6,
+      51.3,
+      55.6,
+      54.7
+     ],
+     "salaire_median_18": 1930,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "histoire-de-l-art",
+     "nom": "Histoire de l'art",
+     "sortants": 363,
+     "stable": [
+      30.2,
+      34.0,
+      42.9,
+      44.2,
+      58.2
+     ],
+     "salarie": [
+      59.2,
+      70.2,
+      67.6,
+      69.7,
+      68.6
+     ],
+     "salaire_median_18": 1690,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "gestion-des-territoires-et-developpement-local",
+     "nom": "Gestion des territoires et developpement local",
+     "sortants": 346,
+     "stable": [
+      30.2,
+      34.8,
+      41.2,
+      47.1,
+      50.6
+     ],
+     "salarie": [
+      61.3,
+      74.9,
+      74.3,
+      75.4,
+      72.5
+     ],
+     "salaire_median_18": 1870,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "psychologie-sociale-du-travail-et-des-organisations",
+     "nom": "Psychologie sociale, du travail et des organisations",
+     "sortants": 288,
+     "stable": [
+      41.6,
+      46.3,
+      55.6,
+      57.9,
+      63.5
+     ],
+     "salarie": [
+      64.2,
+      79.5,
+      80.6,
+      77.4,
+      73.3
+     ],
+     "salaire_median_18": 2070,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "metiers-du-livre-et-de-l-edition",
+     "nom": "Metiers du livre et de l'edition",
+     "sortants": 282,
+     "stable": [
+      44.8,
+      52.9,
+      61.2,
+      67.6,
+      71.9
+     ],
+     "salarie": [
+      61.7,
+      71.8,
+      74.6,
+      73.2,
+      70.7
+     ],
+     "salaire_median_18": 1780,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "intervention-et-developpement-social",
+     "nom": "Intervention et developpement social",
+     "sortants": 279,
+     "stable": [
+      39.1,
+      49.3,
+      57.9,
+      62.6,
+      72.7
+     ],
+     "salarie": [
+      72.4,
+      80.4,
+      77.1,
+      81.1,
+      77.1
+     ],
+     "salaire_median_18": 1850,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "communication-des-organisations",
+     "nom": "Communication des organisations",
+     "sortants": 275,
+     "stable": [
+      45.5,
+      56.2,
+      62.7,
+      68.0,
+      74.2
+     ],
+     "salarie": [
+      60.7,
+      72.8,
+      75.7,
+      70.3,
+      67.4
+     ],
+     "salaire_median_18": 2000,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "journalisme",
+     "nom": "Journalisme",
+     "sortants": 243,
+     "stable": [
+      20.2,
+      24.1,
+      36.7,
+      37.4,
+      47.7
+     ],
+     "salarie": [
+      75.3,
+      79.9,
+      80.3,
+      79.9,
+      70.5
+     ],
+     "salaire_median_18": 2290,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "agrosciences-environnement-territoires-paysage-foret",
+     "nom": "Agrosciences, environnement, territoires, paysage, foret",
+     "sortants": 235,
+     "stable": [
+      48.5,
+      48.5,
+      62.1,
+      63.4,
+      66.7
+     ],
+     "salarie": [
+      58.7,
+      73.3,
+      68.2,
+      74.2,
+      76.3
+     ],
+     "salaire_median_18": 2090,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "humanites-numeriques",
+     "nom": "Humanites numeriques",
+     "sortants": 206,
+     "stable": [
+      48.1,
+      48.2,
+      55.4,
+      60.5,
+      63.8
+     ],
+     "salarie": [
+      50.5,
+      68.5,
+      67.5,
+      65.0,
+      67.0
+     ],
+     "salaire_median_18": 1920,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "patrimoine-et-musees",
+     "nom": "Patrimoine et musees",
+     "sortants": 188,
+     "stable": [
+      17.9,
+      19.5,
+      28.8,
+      34.0,
+      44.0
+     ],
+     "salarie": [
+      56.4,
+      78.0,
+      69.1,
+      78.5,
+      78.5
+     ],
+     "salaire_median_18": 1720,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "culture-et-communication",
+     "nom": "Culture et communication",
+     "sortants": 185,
+     "stable": [
+      27.0,
+      34.1,
+      41.9,
+      47.6,
+      57.8
+     ],
+     "salarie": [
+      60.0,
+      73.0,
+      63.2,
+      68.1,
+      62.7
+     ],
+     "salaire_median_18": 1770,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "civilisations-cultures-et-societes",
+     "nom": "Civilisations, cultures et societes",
+     "sortants": 172,
+     "stable": [
+      36.7,
+      32.3,
+      40.0,
+      37.3,
+      45.5
+     ],
+     "salarie": [
+      52.3,
+      55.8,
+      61.0,
+      64.0,
+      57.6
+     ],
+     "salaire_median_18": 1780,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "archeologie-sciences-pour-l-archeologie",
+     "nom": "Archeologie, sciences pour l'archeologie",
+     "sortants": 163,
+     "stable": [
+      19.1,
+      21.0,
+      19.2,
+      28.6,
+      34.1
+     ],
+     "salarie": [
+      54.6,
+      61.4,
+      63.8,
+      60.1,
+      55.8
+     ],
+     "salaire_median_18": 1720,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "etudes-sur-le-genre",
+     "nom": "Etudes sur le genre",
+     "sortants": 156,
+     "stable": [
+      42.5,
+      38.6,
+      54.2,
+      57.8,
+      56.2
+     ],
+     "salarie": [
+      55.8,
+      63.9,
+      60.8,
+      57.0,
+      56.3
+     ],
+     "salaire_median_18": 1810,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "anthropologie",
+     "nom": "Anthropologie",
+     "sortants": 143,
+     "stable": [
+      25.0,
+      28.8,
+      47.6,
+      41.3,
+      50.0
+     ],
+     "salarie": [
+      44.8,
+      51.0,
+      44.1,
+      52.5,
+      49.0
+     ],
+     "salaire_median_18": 1790,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "ville-et-environnements-urbains",
+     "nom": "Ville et environnements urbains",
+     "sortants": 139,
+     "stable": [
+      58.7,
+      56.3,
+      60.8,
+      64.9,
+      69.2
+     ],
+     "salarie": [
+      66.2,
+      74.1,
+      69.8,
+      79.9,
+      74.8
+     ],
+     "salaire_median_18": 2360,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "sciences-cognitives",
+     "nom": "Sciences cognitives",
+     "sortants": 119,
+     "stable": [
+      45.6,
+      47.8,
+      52.1,
+      50.0,
+      55.7
+     ],
+     "salarie": [
+      47.9,
+      58.0,
+      59.7,
+      57.1,
+      58.8
+     ],
+     "salaire_median_18": 2010,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "psychologie-de-l-education-et-de-la-formation",
+     "nom": "Psychologie de l'education et de la formation",
+     "sortants": 116,
+     "stable": [
+      40.7,
+      39.6,
+      48.9,
+      48.4,
+      51.7
+     ],
+     "salarie": [
+      69.8,
+      87.1,
+      79.3,
+      78.5,
+      76.7
+     ],
+     "salaire_median_18": 2120,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "geographie",
+     "nom": "Geographie",
+     "sortants": 116,
+     "stable": [
+      32.4,
+      35.8,
+      35.8,
+      42.5,
+      43.5
+     ],
+     "salarie": [
+      58.6,
+      68.6,
+      68.6,
+      67.8,
+      72.0
+     ],
+     "salaire_median_18": 2050,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "transport-mobilites-reseaux",
+     "nom": "Transport, mobilites, reseaux",
+     "sortants": 111,
+     "stable": [
+      74.0,
+      75.9,
+      78.7,
+      81.7,
+      85.3
+     ],
+     "salarie": [
+      65.8,
+      78.4,
+      80.2,
+      83.8,
+      85.6
+     ],
+     "salaire_median_18": 2390,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "geomatique",
+     "nom": "Geomatique",
+     "sortants": 96,
+     "stable": [
+      40.6,
+      50.0,
+      57.5,
+      59.5,
+      63.0
+     ],
+     "salarie": [
+      66.7,
+      87.5,
+      83.3,
+      87.5,
+      84.4
+     ],
+     "salaire_median_18": 2230,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "information-documentation",
+     "nom": "Information, documentation",
+     "sortants": 92,
+     "stable": [
+      51.7,
+      60.9,
+      61.5,
+      60.6,
+      62.5
+     ],
+     "salarie": [
+      65.2,
+      69.6,
+      70.7,
+      77.2,
+      69.6
+     ],
+     "salaire_median_18": 2000,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "sciences-de-l-education-et-de-la-formation",
+     "nom": "Sciences de l'education et de la formation",
+     "sortants": 84,
+     "stable": [
+      42.9,
+      49.2,
+      60.9,
+      69.2,
+      75.0
+     ],
+     "salarie": [
+      66.7,
+      77.4,
+      76.2,
+      77.4,
+      76.2
+     ],
+     "salaire_median_18": 1870,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "sciences-de-l-information-et-des-bibliotheques",
+     "nom": "Sciences de l'information et des bibliotheques",
+     "sortants": 60,
+     "stable": [
+      28.6,
+      25.5,
+      32.6,
+      41.2,
+      52.0
+     ],
+     "salarie": [
+      81.7,
+      85.0,
+      81.7,
+      85.0,
+      83.3
+     ],
+     "salaire_median_18": 1830,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "information-et-mediation-scientifique-et-technique",
+     "nom": "Information et mediation scientifique et technique",
+     "sortants": 57,
+     "stable": [
+      48.4,
+      46.1,
+      48.8,
+      60.0,
+      73.7
+     ],
+     "salarie": [
+      54.4,
+      68.4,
+      75.4,
+      70.2,
+      66.7
+     ],
+     "salaire_median_18": 1900,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "sciences-sociales-cooperation-et-developpement-en-amerique-latine-latin-american-studies",
+     "nom": "Sciences sociales, cooperation et developpement en amerique latine/latin american studies",
+     "sortants": 57,
+     "stable": [
+      42.1,
+      45.5,
+      52.2,
+      48.3,
+      51.6
+     ],
+     "salarie": [
+      33.3,
+      37.9,
+      39.7,
+      50.0,
+      53.5
+     ],
+     "salaire_median_18": 1960,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "archives",
+     "nom": "Archives",
+     "sortants": 54,
+     "stable": [
+      10.6,
+      12.8,
+      20.8,
+      26.5,
+      34.0
+     ],
+     "salarie": [
+      87.0,
+      87.0,
+      88.9,
+      90.7,
+      87.0
+     ],
+     "salaire_median_18": 1880,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "communication-publique-et-politique",
+     "nom": "Communication publique et politique",
+     "sortants": 54,
+     "stable": [
+      32.4,
+      38.5,
+      34.1,
+      36.4,
+      43.2
+     ],
+     "salarie": [
+      63.0,
+      72.2,
+      75.9,
+      81.5,
+      81.5
+     ],
+     "salaire_median_18": 1990,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "culture-patrimoine-et-mediation",
+     "nom": "Culture, patrimoine et mediation",
+     "sortants": 43,
+     "stable": [
+      18.2,
+      30.8,
+      39.3,
+      42.9,
+      53.6
+     ],
+     "salarie": [
+      51.2,
+      60.5,
+      65.1,
+      65.1,
+      65.1
+     ],
+     "salaire_median_18": 1800,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "territoires-cultures-patrimoines-paysages",
+     "nom": "Territoires : cultures, patrimoines, paysages",
+     "sortants": 42,
+     "stable": [
+      47.8,
+      46.7,
+      57.6,
+      54.3,
+      62.5
+     ],
+     "salarie": [
+      54.8,
+      69.8,
+      76.7,
+      81.4,
+      74.4
+     ],
+     "salaire_median_18": 1930,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "ethnologie",
+     "nom": "Ethnologie",
+     "sortants": 42,
+     "stable": [
+      37.5,
+      40.7,
+      47.8,
+      42.3,
+      40.0
+     ],
+     "salarie": [
+      57.1,
+      64.3,
+      54.8,
+      61.9,
+      71.4
+     ],
+     "salaire_median_18": null,
+     "parcours_disponibles": false,
+     "promos": [
+      "2021",
+      "2022"
+     ]
+    },
+    {
+     "id": "ethique",
+     "nom": "Ethique",
+     "sortants": 40,
+     "stable": [
+      28.6,
+      32.1,
+      51.9,
+      68.2,
+      59.3
+     ],
+     "salarie": [
+      52.5,
+      70.0,
+      67.5,
+      55.0,
+      67.5
+     ],
+     "salaire_median_18": 2100,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "mondes-medievaux",
+     "nom": "Mondes medievaux",
+     "sortants": 39,
+     "stable": [
+      20.0,
+      24.0,
+      31.8,
+      32.1,
+      37.5
+     ],
+     "salarie": [
+      51.3,
+      64.1,
+      56.4,
+      71.8,
+      61.5
+     ],
+     "salaire_median_18": null,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "sciences-des-religions-et-societes",
+     "nom": "Sciences des religions et societes",
+     "sortants": 37,
+     "stable": [
+      56.2,
+      53.9,
+      53.3,
+      58.8,
+      53.9
+     ],
+     "salarie": [
+      43.2,
+      35.1,
+      40.5,
+      46.0,
+      35.1
+     ],
+     "salaire_median_18": null,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "esthetique",
+     "nom": "Esthetique",
+     "sortants": 36,
+     "stable": [
+      42.9,
+      30.0,
+      26.3,
+      40.0,
+      47.4
+     ],
+     "salarie": [
+      38.9,
+      55.6,
+      52.8,
+      41.7,
+      52.8
+     ],
+     "salaire_median_18": null,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "genie-urbain",
+     "nom": "Genie urbain",
+     "sortants": 34,
+     "stable": [
+      72.7,
+      77.8,
+      80.7,
+      80.7,
+      78.1
+     ],
+     "salarie": [
+      64.7,
+      77.1,
+      88.6,
+      88.6,
+      91.4
+     ],
+     "salaire_median_18": 2530,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "psychologie-du-developpement",
+     "nom": "Psychologie du developpement",
+     "sortants": 32,
+     "stable": [
+      38.5,
+      25.9,
+      36.0,
+      46.4,
+      61.5
+     ],
+     "salarie": [
+      81.2,
+      84.4,
+      78.1,
+      87.5,
+      81.2
+     ],
+     "salaire_median_18": null,
+     "parcours_disponibles": false,
+     "promos": [
+      "2021",
+      "2022"
+     ]
+    },
+    {
+     "id": "museologie-museo-expographie",
+     "nom": "Museologie, museo-expographie",
+     "sortants": 32,
+     "stable": [
+      7.7,
+      9.1,
+      14.8,
+      27.3,
+      38.1
+     ],
+     "salarie": [
+      40.6,
+      68.8,
+      84.4,
+      68.8,
+      65.6
+     ],
+     "salaire_median_18": null,
+     "parcours_disponibles": false,
+     "promos": [
+      "2021",
+      "2022"
+     ]
+    },
+    {
+     "id": "didactique-des-sciences",
+     "nom": "Didactique des sciences",
+     "sortants": 31,
+     "stable": [
+      65.0,
+      60.0,
+      72.7,
+      70.8,
+      70.8
+     ],
+     "salarie": [
+      64.5,
+      80.7,
+      71.0,
+      77.4,
+      77.4
+     ],
+     "salaire_median_18": null,
+     "parcours_disponibles": false,
+     "promos": [
+      "2021",
+      "2022"
+     ]
+    },
+    {
+     "id": "arts-litteratures-langages",
+     "nom": "Arts, litteratures, langages",
+     "sortants": 31,
+     "stable": [
+      30.0,
+      25.0,
+      45.5,
+      45.5,
+      33.3
+     ],
+     "salarie": [
+      32.3,
+      38.7,
+      35.5,
+      35.5,
+      38.7
+     ],
+     "salaire_median_18": null,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "humanites-medicales",
+     "nom": "Humanites medicales",
+     "sortants": 30,
+     "stable": [
+      41.7,
+      36.8,
+      47.1,
+      41.2,
+      50.0
+     ],
+     "salarie": [
+      40.0,
+      63.3,
+      56.7,
+      56.7,
+      53.3
+     ],
+     "salaire_median_18": null,
+     "parcours_disponibles": false,
+     "promos": [
+      "2021",
+      "2022"
+     ]
+    },
+    {
+     "id": "metiers-des-etudes-du-conseil-et-de-l-intervention-meci",
+     "nom": "Metiers des etudes, du conseil et de l'intervention (meci)",
+     "sortants": 30,
+     "stable": [
+      83.3,
+      70.8,
+      77.3,
+      77.3,
+      82.6
+     ],
+     "salarie": [
+      40.0,
+      80.0,
+      73.3,
+      73.3,
+      76.7
+     ],
+     "salaire_median_18": 2700,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "migrations-transnationales-mitra",
+     "nom": "Migrations transnationales (mitra)",
+     "sortants": 30,
+     "stable": [
+      33.3,
+      45.5,
+      45.5,
+      66.7,
+      66.7
+     ],
+     "salarie": [
+      30.0,
+      36.7,
+      36.7,
+      30.0,
+      30.0
+     ],
+     "salaire_median_18": null,
+     "parcours_disponibles": false,
+     "promos": [
+      "2021",
+      "2022"
+     ]
+    },
+    {
+     "id": "epistemologie-histoire-des-sciences-et-des-techniques",
+     "nom": "Epistemologie, histoire des sciences et des techniques",
+     "sortants": 26,
+     "stable": [
+      23.1,
+      15.4,
+      33.3,
+      33.3,
+      26.7
+     ],
+     "salarie": [
+      50.0,
+      50.0,
+      46.1,
+      46.1,
+      57.7
+     ],
+     "salaire_median_18": null,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "techniques-patrimoine-territoires-de-l-industrie-histoire-valorisation-didactique",
+     "nom": "Techniques, patrimoine, territoires de l'industrie:histoire, valorisation didactique",
+     "sortants": 26,
+     "stable": [
+      20.0,
+      18.2,
+      41.7,
+      41.7,
+      36.4
+     ],
+     "salarie": [
+      19.2,
+      42.3,
+      46.1,
+      46.1,
+      42.3
+     ],
+     "salaire_median_18": null,
+     "parcours_disponibles": false,
+     "promos": [
+      "2021",
+      "2022"
+     ]
+    },
+    {
+     "id": "psychanalyse",
+     "nom": "Psychanalyse",
+     "sortants": 25,
+     "stable": [
+      54.5,
+      61.5,
+      50.0,
+      55.6,
+      77.8
+     ],
+     "salarie": [
+      44.0,
+      52.0,
+      40.0,
+      36.0,
+      36.0
+     ],
+     "salaire_median_18": null,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "mondes-anciens",
+     "nom": "Mondes anciens",
+     "sortants": 25,
+     "stable": [
+      26.7,
+      31.6,
+      23.5,
+      27.8,
+      43.8
+     ],
+     "salarie": [
+      60.0,
+      76.0,
+      68.0,
+      72.0,
+      64.0
+     ],
+     "salaire_median_18": null,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "savoirs-en-societes",
+     "nom": "Savoirs en societes",
+     "sortants": 25,
+     "stable": [
+      33.3,
+      44.4,
+      62.5,
+      55.6,
+      55.6
+     ],
+     "salarie": [
+      24.0,
+      36.0,
+      32.0,
+      36.0,
+      36.0
+     ],
+     "salaire_median_18": null,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "territoires-et-developpement",
+     "nom": "Territoires et developpement",
+     "sortants": 25,
+     "stable": [
+      10.0,
+      35.7,
+      38.5,
+      33.3,
+      33.3
+     ],
+     "salarie": [
+      40.0,
+      56.0,
+      52.0,
+      60.0,
+      48.0
+     ],
+     "salaire_median_18": null,
+     "parcours_disponibles": false,
+     "promos": [
+      "2021",
+      "2022"
+     ]
+    },
+    {
+     "id": "migrations-internationales",
+     "nom": "Migrations internationales",
+     "sortants": 22,
+     "stable": [
+      20.0,
+      37.5,
+      50.0,
+      71.4,
+      75.0
+     ],
+     "salarie": [
+      45.5,
+      69.6,
+      69.6,
+      60.9,
+      69.6
+     ],
+     "salaire_median_18": null,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "recherches-comparatives-en-anthropologie-histoire-sociologie",
+     "nom": "Recherches comparatives en anthropologie, histoire, sociologie",
+     "sortants": 22,
+     "stable": [
+      45.5,
+      46.1,
+      23.1,
+      35.7,
+      42.9
+     ],
+     "salarie": [
+      50.0,
+      56.5,
+      56.5,
+      60.9,
+      60.9
+     ],
+     "salaire_median_18": null,
+     "parcours_disponibles": false,
+     "promos": [
+      "2021",
+      "2022"
+     ]
+    },
+    {
+     "id": "demographie",
+     "nom": "Demographie",
+     "sortants": 21,
+     "stable": [
+      30.0,
+      23.1,
+      26.7,
+      29.4,
+      40.0
+     ],
+     "salarie": [
+      47.6,
+      61.9,
+      71.4,
+      81.0,
+      71.4
+     ],
+     "salaire_median_18": null,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "psychologie-neuropsychologie",
+     "nom": "Psychologie:neuropsychologie",
+     "sortants": 20,
+     "stable": [
+      50.0,
+      61.1,
+      62.5,
+      64.7,
+      75.0
+     ],
+     "salarie": [
+      90.0,
+      90.0,
+      80.0,
+      85.0,
+      80.0
+     ],
+     "salaire_median_18": null,
+     "parcours_disponibles": false,
+     "promos": [
+      "2021",
+      "2022"
+     ]
+    },
+    {
+     "id": "etudes-asiatiques",
+     "nom": "Etudes asiatiques",
+     "sortants": 20,
+     "stable": [
+      57.1,
+      33.3,
+      30.0,
+      22.2,
+      50.0
+     ],
+     "salarie": [
+      35.0,
+      45.0,
+      50.0,
+      45.0,
+      40.0
+     ],
+     "salaire_median_18": null,
+     "parcours_disponibles": false,
+     "promos": [
+      "2021",
+      "2022"
+     ]
+    },
+    {
+     "id": "histoire-de-la-philosophie",
+     "nom": "Histoire de la philosophie",
+     "sortants": 19,
+     "stable": [
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     "salarie": [
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     "salaire_median_18": null,
+     "parcours_disponibles": false,
+     "promos": [
+      "2021",
+      "2022"
+     ]
+    },
+    {
+     "id": "archeologie-et-histoire-des-mondes-anciens",
+     "nom": "Archeologie et histoire des mondes anciens",
+     "sortants": 17,
+     "stable": [
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     "salarie": [
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     "salaire_median_18": null,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "histoire-et-philosophie-des-sciences",
+     "nom": "Histoire et philosophie des sciences",
+     "sortants": 13,
+     "stable": [
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     "salarie": [
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     "salaire_median_18": null,
+     "parcours_disponibles": false,
+     "promos": [
+      "2021",
+      "2022"
+     ]
+    },
+    {
+     "id": "migrations",
+     "nom": "Migrations",
+     "sortants": 13,
+     "stable": [
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     "salarie": [
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     "salaire_median_18": null,
+     "parcours_disponibles": false
+    },
+    {
+     "id": "sciences-et-cultures-du-visuel",
+     "nom": "Sciences et cultures du visuel",
+     "sortants": 12,
+     "stable": [
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     "salarie": [
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     "salaire_median_18": null,
+     "parcours_disponibles": false,
+     "promos": [
+      "2021",
+      "2022"
+     ]
+    },
+    {
+     "id": "technologies-de-l-information",
+     "nom": "Technologies de l'information",
+     "sortants": 10,
+     "stable": [
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     "salarie": [
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     "salaire_median_18": null,
+     "parcours_disponibles": false,
+     "promos": [
+      "2021",
+      "2022"
+     ]
+    },
+    {
+     "id": "theologie-protestante",
+     "nom": "Theologie protestante",
+     "sortants": 8,
+     "stable": [
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     "salarie": [
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     "salaire_median_18": null,
+     "parcours_disponibles": false,
+     "promos": [
+      "2021",
+      "2022"
+     ]
+    }
+   ]
+  }
+ ]
 }
