@@ -105,6 +105,49 @@ button.actif {
 }
 
 /* petits multiples - Ilicia */
+.grille-mini {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(215px, 1fr));
+  gap: 10px;
+}
+.mini {
+  border: 1px solid #ddd;
+  padding: 6px;
+  cursor: pointer;
+  font-size: 0.85em;
+}
+.mini:hover {
+  border-color: #333;
+}
+.mini.choisi {
+  border: 2px solid #222;
+}
+.mini-titre {
+  font-weight: bold;
+  min-height: 2.5em;
+}
+.mini-effectif {
+  color: #666;
+}
+.avertissement {
+  color: #b91c1c;
+}
+.non-diffuse {
+  background: #eee;
+  color: #777;
+}
+.voir-plus {
+  margin-top: 12px;
+}
+#infobulle {
+  position: absolute;
+  display: none;
+  background: white;
+  border: 1px solid #999;
+  padding: 4px 6px;
+  font-size: 12px;
+  pointer-events: none;
+}
 
 /* vue B - Yasmina */
 
