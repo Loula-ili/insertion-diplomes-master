@@ -1,0 +1,27 @@
+{
+ "source": "OVE Lyon 1, « Le devenir des diplômés de Master 2020 », mention Informatique",
+ "lien": "https://www.univ-lyon1.fr/medias/fichier/matser-mention-informatique-2020_1706629351001-pdf?ID_FICHE=246362",
+ "promo": "2020",
+ "delai": "30 mois après le diplôme (enquête de décembre 2022)",
+ "parcours": [
+  { "nom": "Data science", "diplomes": 24, "repondants": 14 },
+  { "nom": "Image, développement et technologie 3D (ID3D)", "diplomes": 19, "repondants": 12 },
+  { "nom": "Informatique fondamentale", "diplomes": 39, "repondants": 10 },
+  { "nom": "Intelligence artificielle", "diplomes": 35, "repondants": 26 },
+  { "nom": "Systèmes réseaux infra virtuelles", "diplomes": 25, "repondants": 15 },
+  { "nom": "Technologie de l'information et web", "diplomes": 46, "repondants": 25 }
+ ],
+ "total": { "diplomes": 188, "repondants": 102 },
+ "mention": {
+  "emploi_hors_poursuite": 93.4,
+  "cdi": 88.7,
+  "salaire_net_median": 2400,
+  "auvergne_rhone_alpes": 70.4
+ },
+ "precisions": {
+  "emploi_hors_poursuite": "diplômés en emploi parmi ceux qui n'ont pas poursuivi d'études (71 sur 76)",
+  "cdi": "part des CDI parmi les diplômés en emploi (63 sur 71)",
+  "salaire_net_median": "salaire net mensuel, primes incluses, emploi à temps plein en France (56 réponses)",
+  "auvergne_rhone_alpes": "part des diplômés en emploi qui travaillent en Auvergne-Rhône-Alpes (50 sur 71)"
+ }
+}

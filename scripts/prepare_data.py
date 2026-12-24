@@ -1,5 +1,5 @@
 # prepare_data.py - Ilicia
-# fabrique data/insersup.json a partir de l'api InserSup
+# fabrique data/insersup.json et data/informatique-universites.json a partir de l'api InserSup
 # lancer depuis la racine : python scripts/prepare_data.py
 
 import json
@@ -12,6 +12,10 @@ URL = "https://data.enseignementsup-recherche.gouv.fr/api/explore/v2.1/catalog/d
 
 DELAIS = [6, 12, 18, 24, 30]
 SORTIE = "data/insersup.json"
+SORTIE_INFORMATIQUE = "data/informatique-universites.json"
+
+# code etablissement de Lyon 1 dans InserSup (pour la mettre en avant)
+CODE_LYON1 = "0691774D"
 
 # nom du domaine dans les donnees -> id et nom sur le site
 DOMAINES = {
@@ -225,9 +229,62 @@ def construire_json(lignes):
     }
 
 
+def construire_informatique(lignes):
+    # master Informatique dans chaque etablissement (pour le niveau 3)
+    # on garde la promo 2022 seule et au moins 30 diplomes
+    etablissements = []
+    for l in lignes:
+        if l["libelle_diplome"] != "INFORMATIQUE" or l["uo_lib"] == "National":
+            continue
+        if promo(l) != ("2022",):
+            continue
+
+        sortants = valeur(l, "nb_sortants_6")
+        if sortants is None:
+            sortants = valeur(l, "nb_sortants_30")
+        if sortants is None or sortants < 30:
+            continue
+
+        stable = []
+        salarie = []
+        for d in DELAIS:
+            stable.append(arrondi(valeur(l, "tx_sortants_en_emploi_stable_" + str(d))))
+            salarie.append(arrondi(valeur(l, "tx_sortants_en_emploi_sal_fr_" + str(d))))
+
+        salaire = valeur(l, "salaire_q2_18")
+        if salaire is not None:
+            salaire = int(salaire)
+
+        etablissements.append({
+            "nom": l["uo_lib"],
+            "lyon1": l["etablissement"] == CODE_LYON1,
+            "sortants": int(sortants),
+            "stable": stable,
+            "salarie": salarie,
+            "salaire_median_18": salaire,
+        })
+
+    # du plus grand au plus petit
+    etablissements.sort(key=lambda e: e["sortants"], reverse=True)
+    print(len(etablissements), "etablissements pour le master informatique")
+
+    return {
+        "source": "InserSup (MESR-SIES), édition " + lignes[0]["date_jeu"] + ", master Informatique par établissement, promotion 2022",
+        "delais": DELAIS,
+        "etablissements": etablissements,
+    }
+
+
 lignes = telecharger()
+
 resultat = construire_json(lignes)
 f = open(SORTIE, "w", encoding="utf-8")
 json.dump(resultat, f, ensure_ascii=False, indent=1)
 f.close()
 print("ok ->", SORTIE)
+
+informatique = construire_informatique(lignes)
+f = open(SORTIE_INFORMATIQUE, "w", encoding="utf-8")
+json.dump(informatique, f, ensure_ascii=False, indent=1)
+f.close()
+print("ok ->", SORTIE_INFORMATIQUE)
