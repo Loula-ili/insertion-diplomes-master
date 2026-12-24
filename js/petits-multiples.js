@@ -1,10 +1,14 @@
 // petits-multiples.js - Ilicia
 // niveau 2 : un mini graphique par master du domaine choisi
-// niveau 3 : un mini graphique par parcours (Informatique, donnees fictives pour l'instant)
+// niveau 3 (clic sur Informatique) : fiche OVE Lyon 1 + un mini graphique par etablissement
 // tous a la meme echelle (0 a 100 %) avec le seuil de 70 %
 
 let nombreAffiches = 12; // combien de masters on affiche (bouton voir plus)
 let domaineAffiche = null; // pour revenir a 12 quand on change de domaine
+
+// donnees du niveau 3, chargees ici (pas dans main.js)
+let informatiqueUniversites = null; // data/informatique-universites.json
+let ficheOve = null; // data/lyon1-ove.json
 
 function initPetitsMultiples() {
   // une seule infobulle pour tous les mini graphiques
@@ -13,6 +17,15 @@ function initPetitsMultiples() {
   document.addEventListener("niveau:select", () => dessinerPetitsMultiples());
   document.addEventListener("indicateur:change", () => dessinerPetitsMultiples());
   document.addEventListener("vue:change", () => dessinerPetitsMultiples());
+
+  Promise.all([
+    d3.json("data/informatique-universites.json"),
+    d3.json("data/lyon1-ove.json")
+  ]).then(([universites, ove]) => {
+    informatiqueUniversites = universites;
+    ficheOve = ove;
+    dessinerPetitsMultiples(); // on redessine si on etait deja au niveau 3
+  });
 
   dessinerPetitsMultiples();
 }
@@ -56,39 +69,91 @@ function dessinerMasters() {
   }
 }
 
-// niveau 3
+// niveau 3 : master Informatique
 function dessinerParcours() {
-  const master = APP.trouverMaster(APP.etat.master);
-
   const zone = d3.select("#vue-principale");
   zone.html("");
-  zone.append("h2").text("Parcours du master " + master.nom);
-  if (APP.parcours.fictif) {
-    zone.append("p").attr("class", "exemple").text(APP.parcours.avertissement);
+  zone.append("h2").text("Master Informatique");
+
+  // les fichiers ne sont pas encore charges
+  if (informatiqueUniversites === null || ficheOve === null) {
+    zone.append("p").text("Chargement...");
+    return;
   }
+
+  dessinerFicheOve(zone);
+
+  zone.append("h3").text("Master Informatique par établissement (InserSup, promotion 2022)");
   zone.append("p").attr("class", "titre-indicateur").text(titreIndicateur(APP.etat.indicateur));
 
+  // Lyon 1 en premier, puis les autres (deja tries par effectif dans prepare_data.py)
   const grille = zone.append("div").attr("class", "grille-mini");
-  APP.listeParcours(master.id).forEach(parcours => {
-    dessinerMiniGraphique(grille, parcours, "parcours");
+  informatiqueUniversites.etablissements.forEach(etab => {
+    if (etab.lyon1) dessinerMiniGraphique(grille, etab, "etablissement");
   });
+  informatiqueUniversites.etablissements.forEach(etab => {
+    if (!etab.lyon1) dessinerMiniGraphique(grille, etab, "etablissement");
+  });
+
+  zone.append("p").attr("class", "source").text("Source : " + informatiqueUniversites.source
+    + ". Établissements avec au moins 30 diplômés.");
 }
 
-// un mini graphique pour un master ou un parcours
-// type = "master" ou "parcours" (c'est aussi le niveau envoye au clic)
+// fiche Lyon 1 avec les chiffres de l'OVE
+function dessinerFicheOve(zone) {
+  const fiche = zone.append("div").attr("class", "fiche-ove");
+  fiche.append("h3").text("Lyon 1 : parcours du master Informatique");
+  fiche.append("p").text("Promotion " + ficheOve.promo + ", " + ficheOve.delai);
+
+  // tableau des parcours
+  const tableau = fiche.append("table");
+  const entete = tableau.append("tr");
+  entete.append("th").text("Parcours");
+  entete.append("th").text("Diplômés");
+  entete.append("th").text("Répondants");
+
+  ficheOve.parcours.forEach(p => {
+    const ligne = tableau.append("tr");
+    ligne.append("td").text(p.nom);
+    ligne.append("td").text(p.diplomes);
+    ligne.append("td").text(p.repondants);
+  });
+
+  const total = tableau.append("tr").attr("class", "total");
+  total.append("td").text("Total");
+  total.append("td").text(ficheOve.total.diplomes);
+  total.append("td").text(ficheOve.total.repondants);
+
+  // chiffres de toute la mention (pas par parcours)
+  fiche.append("p").attr("class", "titre-indicateur").text("Résultats de la mention (tous parcours)");
+  const liste = fiche.append("ul");
+  liste.append("li").text(ficheOve.mention.emploi_hors_poursuite + " % en emploi : "
+    + ficheOve.precisions.emploi_hors_poursuite);
+  liste.append("li").text(ficheOve.mention.cdi + " % en CDI : " + ficheOve.precisions.cdi);
+  liste.append("li").text(ficheOve.mention.salaire_net_median + " € de salaire médian : "
+    + ficheOve.precisions.salaire_net_median);
+  liste.append("li").text(ficheOve.mention.auvergne_rhone_alpes + " % en Auvergne-Rhône-Alpes : "
+    + ficheOve.precisions.auvergne_rhone_alpes);
+
+  const source = fiche.append("p").attr("class", "source");
+  source.append("span").text("Source : ");
+  source.append("a").attr("href", ficheOve.lien).attr("target", "_blank").text(ficheOve.source);
+}
+
+// un mini graphique pour un master ou un etablissement
+// type = "master" (cliquable) ou "etablissement" (pas cliquable)
 function dessinerMiniGraphique(grille, element, type) {
   const indicateur = APP.etat.indicateur;
 
-  const carte = grille.append("div")
-    .attr("class", "mini")
-    .on("click", () => emettre("niveau:select", { niveau: type, id: element.id }));
+  const carte = grille.append("div").attr("class", "mini");
 
-  // celui qui est selectionne a un cadre plus epais
-  if (type === "master" && element.id === APP.etat.master) {
-    carte.attr("class", "mini choisi");
-  }
-  if (type === "parcours" && element.id === APP.etat.parcours) {
-    carte.attr("class", "mini choisi");
+  if (type === "master") {
+    carte.on("click", () => emettre("niveau:select", { niveau: "master", id: element.id }));
+    // celui qui est selectionne a un cadre plus epais
+    if (element.id === APP.etat.master) carte.attr("class", "mini choisi");
+  } else {
+    carte.attr("class", "mini pas-cliquable");
+    if (element.lyon1) carte.attr("class", "mini pas-cliquable lyon1");
   }
 
   carte.append("div").attr("class", "mini-titre").text(element.nom);
@@ -98,13 +163,10 @@ function dessinerMiniGraphique(grille, element, type) {
   if (element.sortants !== null && element.sortants < 50) {
     carte.append("div").attr("class", "avertissement").text("Attention : moins de 50 diplômés");
   }
-  if (element.source === "fictif") {
-    carte.append("div").attr("class", "exemple").text("données d'exemple");
-  }
 
   // salaire : une seule valeur, on l'ecrit
   if (indicateur === "salaire") {
-    const salaire = element.salaire_median_18; // n'existe pas pour les parcours
+    const salaire = element.salaire_median_18;
     if (!salaire) {
       carte.attr("class", "mini non-diffuse");
       carte.append("p").text("salaire non diffusé");

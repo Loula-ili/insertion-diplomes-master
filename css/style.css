@@ -139,6 +139,35 @@ button.actif {
 .voir-plus {
   margin-top: 12px;
 }
+/* niveau 3 : etablissements (pas cliquables) et Lyon 1 en avant */
+.mini.pas-cliquable {
+  cursor: default;
+}
+.mini.lyon1 {
+  border: 3px solid #1f6fb2;
+  background: #eef5fb;
+}
+.fiche-ove {
+  border: 1px solid #ddd;
+  padding: 10px;
+  margin-bottom: 16px;
+}
+.fiche-ove h3 {
+  margin-top: 0;
+}
+.fiche-ove table {
+  border-collapse: collapse;
+  font-size: 0.9em;
+}
+.fiche-ove th,
+.fiche-ove td {
+  border-bottom: 1px solid #ddd;
+  padding: 3px 10px;
+  text-align: left;
+}
+.fiche-ove .total {
+  font-weight: bold;
+}
 #infobulle {
   position: absolute;
   display: none;
