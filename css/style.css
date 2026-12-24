@@ -152,5 +152,35 @@ button.actif {
 /* vue B - Yasmina */
 
 /* vue C - Ilicia */
+.ligne-c {
+  cursor: pointer;
+}
+.ligne-c:hover .nom-c {
+  font-weight: bold;
+}
+.nom-c,
+.entete-c {
+  font-size: 12px;
+}
+.avert-c {
+  font-size: 11px;
+  fill: #b91c1c;
+}
+.texte-case {
+  font-size: 11px;
+  pointer-events: none;
+}
+.case-nd {
+  fill: #eee;
+}
+.case-70 {
+  stroke: black;
+  stroke-width: 2px;
+}
+.legende-c {
+  display: block;
+  margin-top: 10px;
+  font-size: 11px;
+}
 
 /* detail - Yasmina */
