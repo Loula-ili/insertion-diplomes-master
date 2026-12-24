@@ -86,12 +86,24 @@ function dessinerVueC() {
       .attr("class", "ligne-c")
       .on("click", () => emettre("niveau:select", { niveau: "master", id: master.id }));
 
+    // master choisi : petite barre orange a gauche et nom en gras
+    let classeNom = "nom-c";
+    if (master.id === APP.etat.master) {
+      classeNom = "nom-c choisi";
+      ligne.append("rect")
+        .attr("class", "marque-choisi")
+        .attr("x", 0)
+        .attr("y", y)
+        .attr("width", 4)
+        .attr("height", hauteurCase - 2);
+    }
+
     // nom du master (coupe s'il est trop long, le nom complet est dans l'infobulle)
     let nom = master.nom;
-    if (nom.length > 38) nom = nom.substring(0, 38) + "...";
+    if (nom.length > 36) nom = nom.substring(0, 36) + "...";
     ligne.append("text")
-      .attr("class", "nom-c")
-      .attr("x", 0)
+      .attr("class", classeNom)
+      .attr("x", 10)
       .attr("y", y + 16)
       .text(nom);
 
@@ -100,7 +112,7 @@ function dessinerVueC() {
         .attr("class", "avert-c")
         .attr("x", largeurNom)
         .attr("y", y + 16)
-        .text("< 50 diplômés");
+        .text("⚠ < 50 dipl.");
     }
 
     // une case par colonne
