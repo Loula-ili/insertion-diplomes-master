@@ -147,13 +147,28 @@ function dessinerMiniGraphique(grille, element, type) {
 
   const carte = grille.append("div").attr("class", "mini");
 
+  // couleur de la courbe : "normale" (bleu) quand rien n'est choisi,
+  // "choisie" (orange) pour le master choisi, "grisee" pour les autres
+  let couleur = "normale";
+
   if (type === "master") {
+    carte.attr("class", "mini cliquable");
     carte.on("click", () => emettre("niveau:select", { niveau: "master", id: element.id }));
-    // celui qui est selectionne a un cadre plus epais
-    if (element.id === APP.etat.master) carte.attr("class", "mini choisi");
+    if (APP.etat.master !== null) {
+      if (element.id === APP.etat.master) {
+        couleur = "choisie";
+        carte.attr("class", "mini cliquable choisi");
+        carte.append("div").attr("class", "badge badge-choisi").text("Master choisi");
+      } else {
+        couleur = "grisee";
+      }
+    }
   } else {
-    carte.attr("class", "mini pas-cliquable");
-    if (element.lyon1) carte.attr("class", "mini pas-cliquable lyon1");
+    // etablissements du niveau 3 : pas cliquables
+    if (element.lyon1) {
+      carte.attr("class", "mini lyon1");
+      carte.append("div").attr("class", "badge badge-lyon1").text("Lyon 1");
+    }
   }
 
   carte.append("div").attr("class", "mini-titre").text(element.nom);
@@ -161,14 +176,14 @@ function dessinerMiniGraphique(grille, element, type) {
     carte.append("div").attr("class", "mini-effectif").text(element.sortants + " diplômés");
   }
   if (element.sortants !== null && element.sortants < 50) {
-    carte.append("div").attr("class", "avertissement").text("Attention : moins de 50 diplômés");
+    carte.append("div").attr("class", "avertissement").text("⚠ Moins de 50 diplômés");
   }
 
   // salaire : une seule valeur, on l'ecrit
   if (indicateur === "salaire") {
     const salaire = element.salaire_median_18;
     if (!salaire) {
-      carte.attr("class", "mini non-diffuse");
+      carte.attr("class", carte.attr("class") + " non-diffuse");
       carte.append("p").text("salaire non diffusé");
     } else {
       carte.append("p").attr("class", "chiffre-salaire").text(salaire + " €");
@@ -184,14 +199,14 @@ function dessinerMiniGraphique(grille, element, type) {
     if (valeurs[i] !== null) nbConnues++;
   }
   if (nbConnues === 0) {
-    carte.attr("class", "mini non-diffuse");
+    carte.attr("class", carte.attr("class") + " non-diffuse");
     carte.append("p").text("données non diffusées (moins de 20 diplômés)");
     return;
   }
 
   const largeur = 200;
   const hauteur = 110;
-  const marge = { haut: 8, droite: 10, bas: 20, gauche: 28 };
+  const marge = { haut: 8, droite: 16, bas: 20, gauche: 28 };
 
   // meme echelle pour tous les mini graphiques
   const x = d3.scaleLinear().domain([6, 30]).range([marge.gauche, largeur - marge.droite]);
@@ -229,7 +244,7 @@ function dessinerMiniGraphique(grille, element, type) {
 
   svg.append("path")
     .datum(points)
-    .attr("class", "courbe")
+    .attr("class", "courbe " + couleur)
     .attr("d", ligne);
 
   // points + infobulle au survol
@@ -237,7 +252,7 @@ function dessinerMiniGraphique(grille, element, type) {
   svg.selectAll("circle")
     .data(pointsConnus)
     .join("circle")
-    .attr("class", "point")
+    .attr("class", "point " + couleur)
     .attr("cx", p => x(p.delai))
     .attr("cy", p => y(p.valeur))
     .attr("r", 4)

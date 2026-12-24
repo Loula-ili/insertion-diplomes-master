@@ -57,49 +57,83 @@ button.actif {
 }
 
 /* domaines - Ilicia */
+/* couleurs de mes vues :
+   bleu #257de0 = courbes quand rien n'est choisi
+   orange #d9590b = master choisi
+   gris #8c8c8c = les autres masters quand un master est choisi
+   gris fonce #444 / #555 = textes secondaires */
 .titre-indicateur {
   font-weight: bold;
+  font-size: 14px;
 }
 .grille-domaines {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
   gap: 16px;
 }
 .carte-domaine {
-  border: 1px solid #ddd;
-  padding: 8px;
+  border: 1px solid #d0d0d0;
+  border-radius: 6px;
+  padding: 10px;
   cursor: pointer;
 }
 .carte-domaine:hover {
-  border-color: #333;
+  border-color: #257de0;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12);
 }
 .carte-domaine h3 {
-  margin: 0 0 4px;
-  font-size: 1em;
+  margin: 0 0 6px;
+  font-size: 15px;
+}
+/* axes lisibles : 11 px minimum */
+.carte-domaine .tick text,
+.mini .tick text {
+  font-size: 11px;
+  fill: #444;
+}
+.carte-domaine .domain,
+.carte-domaine .tick line,
+.mini .domain,
+.mini .tick line {
+  stroke: #999;
 }
 /* courbes, points et seuil : aussi utilises par les petits multiples */
 .courbe {
   fill: none;
-  stroke: #1f6fb2;
+  stroke: #257de0;
   stroke-width: 2px;
 }
+.courbe.choisie {
+  stroke: #d9590b;
+  stroke-width: 3px;
+}
+.courbe.grisee {
+  stroke: #8c8c8c;
+  stroke-width: 1.5px;
+}
 .point {
-  fill: #1f6fb2;
+  fill: #257de0;
+}
+.point.choisie {
+  fill: #d9590b;
+}
+.point.grisee {
+  fill: #8c8c8c;
 }
 .seuil {
-  stroke: #888;
-  stroke-dasharray: 4 4;
+  stroke: #666;
+  stroke-dasharray: 4 3;
 }
 .texte-seuil,
 .texte-valeur {
   font-size: 11px;
-  fill: #555;
+  fill: #444;
 }
 .barre-salaire {
-  fill: #1f6fb2;
+  fill: #257de0;
 }
 .chiffre-salaire {
-  font-size: 1.4em;
+  font-size: 20px;
   font-weight: bold;
   margin: 4px 0;
 }
@@ -108,74 +142,116 @@ button.actif {
 .grille-mini {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(215px, 1fr));
-  gap: 10px;
+  gap: 12px;
 }
 .mini {
-  border: 1px solid #ddd;
-  padding: 6px;
-  cursor: pointer;
-  font-size: 0.85em;
+  border: 1px solid #d0d0d0;
+  border-radius: 6px;
+  padding: 8px;
+  font-size: 13px;
 }
-.mini:hover {
-  border-color: #333;
+/* survol seulement sur les cartes cliquables (masters), pas sur les etablissements */
+.mini.cliquable {
+  cursor: pointer;
+}
+.mini.cliquable:hover {
+  border-color: #257de0;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12);
 }
 .mini.choisi {
-  border: 2px solid #222;
+  border: 2px solid #d9590b;
+}
+.mini.lyon1 {
+  border: 3px solid #222;
+}
+/* badges : un mot en plus de la couleur */
+.badge {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: bold;
+  color: white;
+  padding: 1px 6px;
+  border-radius: 3px;
+  margin-bottom: 4px;
+}
+.badge-choisi {
+  background: #b54708;
+}
+.badge-lyon1 {
+  background: #222;
 }
 .mini-titre {
   font-weight: bold;
-  min-height: 2.5em;
+  min-height: 2.6em;
 }
 .mini-effectif {
-  color: #666;
+  color: #555;
 }
 .avertissement {
   color: #b91c1c;
+  font-weight: bold;
 }
 .non-diffuse {
-  background: #eee;
-  color: #777;
+  background: #f0f0f0;
+  color: #555;
 }
 .voir-plus {
   margin-top: 12px;
+  padding: 6px 12px;
+  font-size: 13px;
+  cursor: pointer;
 }
-/* niveau 3 : etablissements (pas cliquables) et Lyon 1 en avant */
-.mini.pas-cliquable {
-  cursor: default;
-}
-.mini.lyon1 {
-  border: 3px solid #1f6fb2;
-  background: #eef5fb;
-}
+/* fiche OVE Lyon 1 */
 .fiche-ove {
-  border: 1px solid #ddd;
-  padding: 10px;
-  margin-bottom: 16px;
+  border: 1px solid #d0d0d0;
+  border-radius: 6px;
+  padding: 14px;
+  margin-bottom: 20px;
 }
 .fiche-ove h3 {
   margin-top: 0;
 }
 .fiche-ove table {
   border-collapse: collapse;
-  font-size: 0.9em;
+  font-size: 13px;
+  margin: 8px 0 14px;
+}
+.fiche-ove th {
+  background: #f3f3f3;
 }
 .fiche-ove th,
 .fiche-ove td {
-  border-bottom: 1px solid #ddd;
-  padding: 3px 10px;
+  border-bottom: 1px solid #e0e0e0;
+  padding: 6px 14px;
   text-align: left;
+}
+/* chiffres alignes a droite */
+.fiche-ove th:nth-child(n+2),
+.fiche-ove td:nth-child(n+2) {
+  text-align: right;
 }
 .fiche-ove .total {
   font-weight: bold;
+}
+.fiche-ove li {
+  margin-bottom: 4px;
+}
+.fiche-ove .source {
+  font-size: 13px;
+  color: #333;
+  border-top: 1px solid #e0e0e0;
+  padding-top: 8px;
 }
 #infobulle {
   position: absolute;
   display: none;
   background: white;
   border: 1px solid #999;
-  padding: 4px 6px;
+  border-radius: 4px;
+  padding: 6px 8px;
   font-size: 12px;
   pointer-events: none;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
 }
 
 /* vue B - Yasmina */
@@ -186,13 +262,21 @@ button.actif {
 }
 .ligne-c:hover .nom-c {
   font-weight: bold;
+  fill: #257de0;
 }
 .nom-c,
 .entete-c {
   font-size: 12px;
 }
+.nom-c.choisi {
+  font-weight: bold;
+}
+.marque-choisi {
+  fill: #d9590b;
+}
 .avert-c {
   font-size: 11px;
+  font-weight: bold;
   fill: #b91c1c;
 }
 .texte-case {
@@ -200,15 +284,15 @@ button.actif {
   pointer-events: none;
 }
 .case-nd {
-  fill: #eee;
+  fill: #f0f0f0;
 }
 .case-70 {
-  stroke: black;
+  stroke: #222;
   stroke-width: 2px;
 }
 .legende-c {
   display: block;
-  margin-top: 10px;
+  margin-top: 12px;
   font-size: 11px;
 }
 
