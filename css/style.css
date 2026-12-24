@@ -57,8 +57,97 @@ button.actif {
 }
 
 /* domaines - Ilicia */
+.titre-indicateur {
+  font-weight: bold;
+}
+.grille-domaines {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+.carte-domaine {
+  border: 1px solid #ddd;
+  padding: 8px;
+  cursor: pointer;
+}
+.carte-domaine:hover {
+  border-color: #333;
+}
+.carte-domaine h3 {
+  margin: 0 0 4px;
+  font-size: 1em;
+}
+/* courbes, points et seuil : aussi utilises par les petits multiples */
+.courbe {
+  fill: none;
+  stroke: #1f6fb2;
+  stroke-width: 2px;
+}
+.point {
+  fill: #1f6fb2;
+}
+.seuil {
+  stroke: #888;
+  stroke-dasharray: 4 4;
+}
+.texte-seuil,
+.texte-valeur {
+  font-size: 11px;
+  fill: #555;
+}
+.barre-salaire {
+  fill: #1f6fb2;
+}
+.chiffre-salaire {
+  font-size: 1.4em;
+  font-weight: bold;
+  margin: 4px 0;
+}
 
 /* petits multiples - Ilicia */
+.grille-mini {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(215px, 1fr));
+  gap: 10px;
+}
+.mini {
+  border: 1px solid #ddd;
+  padding: 6px;
+  cursor: pointer;
+  font-size: 0.85em;
+}
+.mini:hover {
+  border-color: #333;
+}
+.mini.choisi {
+  border: 2px solid #222;
+}
+.mini-titre {
+  font-weight: bold;
+  min-height: 2.5em;
+}
+.mini-effectif {
+  color: #666;
+}
+.avertissement {
+  color: #b91c1c;
+}
+.non-diffuse {
+  background: #eee;
+  color: #777;
+}
+.voir-plus {
+  margin-top: 12px;
+}
+#infobulle {
+  position: absolute;
+  display: none;
+  background: white;
+  border: 1px solid #999;
+  padding: 4px 6px;
+  font-size: 12px;
+  pointer-events: none;
+}
 
 /* vue B - Yasmina */
 
