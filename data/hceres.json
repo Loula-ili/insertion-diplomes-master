@@ -1,1 +1,34 @@
-[]
+[
+  {
+    "master_id": "informatique",
+    "etablissement": "Université Claude Bernard Lyon 1",
+    "co_accreditation": "Master co-accrédité par 7 établissements de Lyon et Saint-Étienne (Lyon 1, Centrale Lyon, ENS de Lyon, Lyon 2, Université Jean Monnet, Mines Saint-Étienne, IMT), 15 parcours sur 6 sites.",
+    "parcours": [
+      "Data science",
+      "Image, développement et technologie 3D (ID3D)",
+      "Informatique fondamentale",
+      "Intelligence artificielle",
+      "Systèmes réseaux et infrastructures virtuelles",
+      "Technologies de l'information et du Web"
+    ],
+    "avis": "Le master Informatique de l'Université de Lyon (ComUE Lyon) offre une formation diversifiée avec une bonne insertion professionnelle et des poursuites en thèse.",
+    "points_forts": [
+      "Très bonne insertion professionnelle des diplômés.",
+      "Très bons taux de réussite.",
+      "Bon taux d'encadrement par une équipe aux compétences adaptées aux objectifs de la formation.",
+      "Adossement scientifique de qualité.",
+      "Internationalisation bien développée."
+    ],
+    "points_faibles": [
+      "Manque de cohérence globale de la formation.",
+      "Faible pratique de l'évaluation des enseignements.",
+      "Approche par compétences non développée.",
+      "Fonctionnement, composition et rôle du conseil de perfectionnement flous."
+    ],
+    "insertion": "D'après les enquêtes de la formation, 97 % des diplômés ont un emploi 6 mois après le diplôme, et 100 % après 12 mois. Le rapport regrette le manque d'information sur les métiers exercés et les types de contrat.",
+    "annee": 2020,
+    "campagne": "Campagne d'évaluation 2019-2020, vague A (rapport publié le 22/12/2020)",
+    "lien_rapport": "https://www.hceres.fr/sites/default/files/media/downloads/a2021-ev-0691774d-def-fo210020559-032306-rd.pdf",
+    "pages": "fiche du master Informatique, pages 178 à 181 du rapport"
+  }
+]

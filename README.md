@@ -1,31 +1,29 @@
 # Que deviennent les diplômés ?
 
-**Insertion professionnelle après un master universitaire en France : quelles disciplines mènent le plus vite à un emploi stable ?**
+Insertion professionnelle après un master universitaire en France : quelles disciplines mènent le plus vite à un emploi stable ?
 
-Projet du cours *Visualisation interactive de données*, M2, Université Lyon 1, 2026-2027.
-Groupe : Ilicia, Yasmina.
+Projet du cours *Visualisation interactive de données* (M2, Université Lyon 1, 2026-2027), fait par Ilicia et Yasmina.
 
 > Comment pourrait-on permettre à un étudiant de licence qui choisit son master de comparer la vitesse d'accès à un emploi stable selon les disciplines ?
 
 ## Le projet
 
-La visualisation permet à un étudiant de licence de voir, discipline par discipline, comment la part de diplômés de master en emploi stable (CDI ou fonction publique, parmi les salariés) évolue de 6 à 30 mois après le diplôme. Elle comprend trois vues :
+Le site montre, pour les masters de la promotion 2022, la part des diplômés salariés qui ont un emploi stable (CDI ou fonction publique) de 6 à 30 mois après le diplôme.
 
-- **Vue d'ensemble** : une carte de chaleur de toutes les disciplines à tous les délais.
-- **Départ et arrivée** : le niveau de chaque discipline à 6 mois et à 30 mois, avec sa progression.
-- **Vue détail** : la courbe de sa discipline, comparée à une autre discipline et à la moyenne des masters, avec un seuil de 70 %.
+On commence par les quatre grands domaines. Un clic sur un domaine affiche ses masters, de trois façons au choix : des petits graphiques côte à côte, une vue « départ / arrivée » qui relie la valeur à 6 mois et celle à 30 mois et trie les masters par progression, ou une carte de chaleur. Pour l'informatique, on descend jusqu'aux établissements, avec Lyon 1 mis en avant.
 
-Un clic sur une discipline dans les vues d'ensemble ouvre la vue détail.
+Un clic sur un master ouvre sa courbe en grand à droite : on y voit quand il atteint 70 % d'emplois stables, on peut le comparer à un autre master, et la moyenne du domaine est en pointillés.
 
 ## Liens
 
-- **Site en ligne** : https://loula-ili.github.io/insertion-diplomes-master/ *(bientôt disponible)*
-- **Document de cadrage et esquisses** : [Wiki](https://github.com/Loula-ili/insertion-diplomes-master/wiki/Document-de-cadrage)
+- Site : https://loula-ili.github.io/insertion-diplomes-master/
+- Document de cadrage et esquisses : [wiki](https://github.com/Loula-ili/insertion-diplomes-master/wiki/Document-de-cadrage)
 
 ## Données
 
 - [InserSup (MESR-SIES)](https://data.enseignementsup-recherche.gouv.fr/explore/dataset/fr-esr-insersup) : insertion des diplômés à 6, 12, 18, 24 et 30 mois, par discipline et par établissement. Licence Ouverte Etalab 2.0.
 - [Enquête Insertion professionnelle des diplômés de Master (MESR)](https://data.enseignementsup-recherche.gouv.fr/explore/dataset/fr-esr-insertion_professionnelle-master/) : source complémentaire.
+- Pour le master Informatique de Lyon 1 : la fiche de l'OVE Lyon 1 sur les diplômés 2020 et le [rapport d'évaluation du Hcéres](https://www.hceres.fr/sites/default/files/media/downloads/a2021-ev-0691774d-def-fo210020559-032306-rd.pdf) (campagne 2019-2020).
 
 ## Technologies
 
