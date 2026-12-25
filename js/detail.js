@@ -146,7 +146,8 @@ function dessinerFicheHceres(zone, master) {
   bloc.append("p").attr("class", "a-note").text(fiche.etablissement + " · " + fiche.campagne);
   // les chiffres InserSup sont nationaux, la fiche ne concerne qu'un etablissement
   bloc.append("p").attr("class", "a-hceres-precision")
-    .text("Attention : cette évaluation concerne un seul établissement, alors que les chiffres InserSup au-dessus sont nationaux.");
+    .text("Cette évaluation porte seulement sur le master de " + fiche.etablissement +
+      ". Les chiffres InserSup au-dessus sont nationaux.");
 
   bloc.append("blockquote").attr("class", "a-hceres-avis").text("« " + fiche.avis + " »");
 
@@ -365,8 +366,8 @@ function dessinerCourbes(zone, series, indicateur) {
 // salaire median : une seule valeur (18 mois), donc une barre par master
 function dessinerSalaires(zone, series) {
   zone.append("p").attr("class", "a-note")
-    .text("Le salaire médian n'est publié qu'à 18 mois : on compare donc une seule valeur. " +
-      "Pour le domaine, c'est la moyenne des salaires médians de ses masters (approximation).");
+    .text("Le salaire médian n'est publié qu'à 18 mois, on ne compare donc qu'une valeur. " +
+      "Pour le domaine, on a fait la moyenne des salaires médians de ses masters, ce qui donne une valeur approchée.");
 
   const salaireMax = d3.max(series, s => s.element.salaire_median_18 || 0);
   const x = d3.scaleLinear().domain([0, salaireMax || 1]).range([0, 260]);

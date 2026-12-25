@@ -231,7 +231,7 @@ function dessinerGraphiqueVueB(zone, domaine, masters, indicateur) {
       infobulle.append("div").text("6 mois : " + pourcent(v6) + " → 30 mois : " + pourcent(v30));
       infobulle.append("div").text("Progression : " + textePoints(progression(ligne.valeurs)));
       if (!ligne.moyenne) {
-        infobulle.append("div").attr("class", "b-indice").text("Cliquer pour voir le détail");
+        infobulle.append("div").attr("class", "b-indice").text("Cliquez pour voir le détail");
       }
       infobulle
         .style("left", (event.pageX + 14) + "px")
